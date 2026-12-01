@@ -1,0 +1,2818 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中粮·祥云国际生活区 ｜ 大师联袂定制·藏品级私享花园大平层</title>
+
+  <!-- Google Fonts：Cormorant Garamond 建筑衬线与数字 + Noto Serif SC 中文画册衬线 + Plus Jakarta Sans / Noto Sans SC 正文 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- 1 Mayfair 建筑画册设计令牌：一层方案 A/B（暖石灰岩羊皮纸 + 普鲁士蓝 + 牛血红 + 古铜金）与地下层方案 D（深炭墨 + 香槟古铜） -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            limestone: '#F6F2EA',    // 1F 主底色：暖石灰岩羊皮纸
+            linen: '#EDE6D8',        // 1F 交替底色：浅古董亚麻
+            ink: '#1C1B19',          // 深炭褐主文字
+            taupe: '#686259',        // 暖灰褐辅助文字
+            prussian: {
+              DEFAULT: '#1A2C47',    // 方案 B 点缀：普鲁士深蓝（呼应室内蓝沙发）
+              soft: 'rgba(26, 44, 71, 0.12)'
+            },
+            oxblood: {
+              DEFAULT: '#7B292E',    // 方案 B 点缀：牛血红（呼应室内红钢梁与红单椅）
+              muted: '#9A3D42'
+            },
+            brass: {
+              DEFAULT: '#947852',    // 古典黄铜金
+              light: '#C6A878',      // 深色章节香槟古铜
+              dark: '#7A6140'
+            },
+            obsidian: {
+              DEFAULT: '#191817',    // B1 方案 D 主底色：深炭墨
+              elevated: '#22201E',   // B1 方案 D 交替底色：暖深褐黑
+              ink: '#F3EFE7',        // B1 深色章节暖石白主字
+              muted: '#A8A095'       // B1 深色章节浅暖灰辅字
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', '"Noto Serif SC"', 'Georgia', 'serif'],
+            serif: ['"Noto Serif SC"', '"Songti SC"', 'STSong', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans SC"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F6F2EA;
+      color: #1C1B19;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* ==================== 欧洲古董菱形纹样背景系统（方案三：空间色系隐喻纹） ==================== */
+    /* 01 · 暖石白（序言 / 一层套房 / 阳光房 / 预约）：普鲁士蓝清雅菱（56px） + 微粒纸纹 */
+    .bg-diamond-light {
+      background-color: #F6F2EA;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 0L56 28L28 56L0 28Z' fill='none' stroke='%231A2C47' stroke-opacity='0.11' stroke-width='0.75'/%3E%3Ccircle cx='28' cy='0' r='0.95' fill='%231A2C47' fill-opacity='0.20'/%3E%3Ccircle cx='28' cy='56' r='0.95' fill='%231A2C47' fill-opacity='0.20'/%3E%3Ccircle cx='0' cy='28' r='0.95' fill='%231A2C47' fill-opacity='0.20'/%3E%3Ccircle cx='56' cy='28' r='0.95' fill='%231A2C47' fill-opacity='0.20'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.022'/%3E%3C/svg%3E");
+    }
+
+    /* 02 · 古董亚麻（一层餐厨 / 交付档案 / 页脚）：暖赭古铜宽菱（64px 双层） + 亚麻微粒 */
+    .bg-diamond-linen {
+      background-color: #EDE6D8;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z' fill='none' stroke='%239A7342' stroke-opacity='0.16' stroke-width='0.8'/%3E%3Cpath d='M32 10L54 32L32 54L10 32Z' fill='none' stroke='%239A7342' stroke-opacity='0.075' stroke-width='0.55'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.026'/%3E%3C/svg%3E");
+    }
+
+    /* 03 · 深炭墨（B1 会客厅与长桌画廊）：普蓝 × 香槟金双菱（68px，呼应深蓝模块沙发） */
+    .bg-diamond-dark {
+      background-color: #191817;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Cpath d='M34 0L68 34L34 68L0 34Z' fill='none' stroke='%23C6A878' stroke-opacity='0.14' stroke-width='0.75'/%3E%3Cpath d='M34 10L58 34L34 58L10 34Z' fill='none' stroke='%234D73A8' stroke-opacity='0.20' stroke-width='0.7'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+    }
+
+    /* 04 · 暖深褐（B1 影音室、楼梯与卧室二）：酒红 × 暗金细菱（52px，呼应暗红钢梁与粉砖泡池） */
+    .bg-diamond-dark-alt {
+      background-color: #22201E;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='52' viewBox='0 0 52 52'%3E%3Cpath d='M26 0L52 26L26 52L0 26Z' fill='none' stroke='%23C6A878' stroke-opacity='0.12' stroke-width='0.65'/%3E%3Cpath d='M26 9L43 26L26 43L9 26Z' fill='none' stroke='%239E3B42' stroke-opacity='0.22' stroke-width='0.65'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+    }
+
+    /* 细腻建筑分割细线（浅色 / 深色双版本） */
+    .hairline-b { border-bottom: 1px solid rgba(26, 44, 71, 0.14); }
+    .hairline-t { border-top: 1px solid rgba(26, 44, 71, 0.14); }
+    .hairline-border { border: 1px solid rgba(148, 120, 82, 0.24); }
+
+    .hairline-dark-b { border-bottom: 1px solid rgba(198, 168, 120, 0.2); }
+    .hairline-dark-t { border-top: 1px solid rgba(198, 168, 120, 0.2); }
+    .hairline-dark-border { border: 1px solid rgba(198, 168, 120, 0.26); }
+
+    /* 首屏仅底部约 30% 轻柔线性蒙层，上方 70% 零遮挡 */
+    .hero-whisper-scrim {
+      background: linear-gradient(
+        to top,
+        rgba(18, 17, 15, 0.64) 0%,
+        rgba(18, 17, 15, 0.28) 54%,
+        rgba(18, 17, 15, 0) 100%
+      );
+    }
+
+    /* 画册慢速上浮渐显 */
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 1.05s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 浅色章节博物馆装裱双细线画框 */
+    .gallery-matte {
+      padding: 7px;
+      border: 1px solid rgba(148, 120, 82, 0.26);
+      box-shadow: inset 0 0 0 1px rgba(26, 44, 71, 0.05), 0 14px 36px -20px rgba(28, 27, 25, 0.16);
+      background-color: rgba(250, 247, 240, 0.85);
+    }
+
+    /* 深色画廊章节装裱画框 */
+    .gallery-matte-dark {
+      padding: 7px;
+      border: 1px solid rgba(198, 168, 120, 0.28);
+      box-shadow: inset 0 0 0 1px rgba(243, 239, 231, 0.05), 0 18px 42px -20px rgba(0, 0, 0, 0.55);
+      background-color: rgba(34, 32, 30, 0.92);
+    }
+
+    .gallery-img-wrap { overflow: hidden; }
+    .gallery-img-wrap img {
+      transform: scale(1.03);
+      transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-block.is-visible .gallery-img-wrap img,
+    .gallery-img-wrap:hover img {
+      transform: scale(1.0);
+    }
+
+    /* 家具注脚轻触圆点呼吸动效 */
+    @keyframes brassPulse {
+      0% { transform: scale(1); opacity: 0.7; }
+      75%, 100% { transform: scale(2.0); opacity: 0; }
+    }
+    .craft-hotspot::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 1px solid rgba(246, 242, 234, 0.9);
+      animation: brassPulse 3s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      pointer-events: none;
+    }
+
+    /* 家具说明抽屉：默认收起，点开 + 后平滑展开 */
+    .hotspot-note-drawer {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      transition: grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.35s ease,
+                  margin-top 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hotspot-note-drawer.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 1rem;
+    }
+    .hotspot-note-drawer-inner { overflow: hidden; }
+
+    /* 微缩建筑平面随行导览状态（支持明暗双主题自适应） */
+    .keyplan-zone {
+      fill: transparent;
+      stroke: rgba(26, 44, 71, 0.30);
+      stroke-width: 1;
+      transition: fill 0.35s ease, stroke 0.35s ease;
+    }
+    .keyplan-zone:hover { fill: rgba(148, 120, 82, 0.14); }
+    .keyplan-zone.is-active {
+      fill: rgba(123, 41, 46, 0.18);
+      stroke: #7B292E;
+      stroke-width: 1.5;
+    }
+
+    /* 当滚动至 B1 深炭画廊区时，导览卡片自动切换为深炭玻璃态 */
+    #keyplan-floating.is-dark #keyplan-panel,
+    #keyplan-floating.is-dark #keyplan-mobile-pill,
+    #keyplan-floating.is-dark #keyplan-reopen-btn {
+      background-color: rgba(25, 24, 23, 0.92);
+      border-color: rgba(198, 168, 120, 0.30);
+      color: #F3EFE7;
+    }
+    #keyplan-floating.is-dark .kp-subtle { color: #A8A095; }
+    #keyplan-floating.is-dark .kp-title { color: #F3EFE7; }
+    #keyplan-floating.is-dark .kp-divider { border-color: rgba(198, 168, 120, 0.22); }
+    #keyplan-floating.is-dark .kp-outline { stroke: rgba(243, 239, 231, 0.32); }
+    #keyplan-floating.is-dark .kp-svg-label { fill: #E9E2D6; }
+    #keyplan-floating.is-dark .kp-svg-floor { fill: #C6A878; }
+    #keyplan-floating.is-dark .keyplan-zone { stroke: rgba(243, 239, 231, 0.28); }
+    #keyplan-floating.is-dark .keyplan-zone.is-active {
+      fill: rgba(198, 168, 120, 0.24);
+      stroke: #C6A878;
+    }
+
+    /* 页尾手风琴平滑过渡 */
+    .archive-collapse-grid {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .archive-collapse-grid.is-open { grid-template-rows: 1fr; }
+    .archive-collapse-inner { overflow: hidden; }
+
+    /* ==================== 出版级画册 PDF 打印排版 (@media print) ==================== */
+    @page {
+      size: A4 landscape;
+      margin: 0;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html, body {
+        width: 297mm;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        font-size: 13px !important;
+      }
+
+      /* 隐藏交互控件与不适合静态打印的元素 */
+      #site-header,
+      #keyplan-floating,
+      #minimal-toast,
+      #toggle-all-archive-btn,
+      #copy-share-btn,
+      .print-hide,
+      .craft-note-pin,
+      .hotspot-note-drawer,
+      #hero a[href="#viewing"],
+      #viewing-form-card {
+        display: none !important;
+      }
+
+      /* 强制所有渐显块与图片完整可见 */
+      .reveal-block {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .gallery-img-wrap img {
+        transform: none !important;
+      }
+
+      /* 第 1 页：全幅封面 */
+      #hero {
+        height: 210mm !important;
+        min-height: 210mm !important;
+        max-height: 210mm !important;
+        break-after: page;
+        page-break-after: always;
+      }
+
+      /* 序言页：独立成页，居中留白 */
+      #spatial-monograph > section:first-child {
+        min-height: 210mm !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 24mm 20mm !important;
+        break-after: page;
+        page-break-after: always;
+      }
+
+      /* 各大空间章节起新页，紧凑留白 */
+      #floor1-public,
+      #floor1-private,
+      #basement-living,
+      #basement-retreat,
+      #garden-tea,
+      #archive {
+        padding: 12mm 14mm !important;
+        break-before: page;
+        page-break-before: always;
+      }
+
+      #floor1-public > div,
+      #floor1-private > div,
+      #basement-living > div,
+      #basement-retreat > div,
+      #garden-tea > div,
+      #archive > div,
+      #viewing > div,
+      footer > div {
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+
+      /* 强制在 A4 横版打印视口激活桌面端 12 列画册排布，避免单列堆叠拉垮跨页 */
+      .grid.lg\:grid-cols-12,
+      .grid.md\:grid-cols-12 {
+        display: grid !important;
+        grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+        gap: 7mm !important;
+        align-items: start !important;
+      }
+      .grid.sm\:grid-cols-2,
+      .grid.md\:grid-cols-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 6mm !important;
+      }
+      .lg\:col-span-8 { grid-column: span 8 / span 8 !important; }
+      .lg\:col-span-7, .md\:col-span-7 { grid-column: span 7 / span 7 !important; }
+      .lg\:col-span-6, .md\:col-span-6 { grid-column: span 6 / span 6 !important; }
+      .lg\:col-span-5, .md\:col-span-5 { grid-column: span 5 / span 5 !important; }
+      .lg\:col-span-4 { grid-column: span 4 / span 4 !important; }
+      .lg\:order-1 { order: 1 !important; }
+      .lg\:order-2 { order: 2 !important; }
+      .md\:pt-14, .md\:pt-10, .md\:pt-8, .lg\:pt-12, .lg\:pt-8, .sm\:pt-12 {
+        padding-top: 0 !important;
+      }
+
+      /* 章节眉题紧跟第一排图文，绝不孤立占页 */
+      #spatial-monograph section > div > div:first-child {
+        margin-bottom: 6mm !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+
+      /* 每个非对称双图排布作为一个完整跨页单元，不拆散图与图注 */
+      #spatial-monograph .grid {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .mt-20, .lg\:mt-32 {
+        margin-top: 0 !important;
+        padding-top: 14mm !important;
+        min-height: 186mm !important;
+        break-before: page !important;
+        page-break-before: always !important;
+      }
+
+      /* 控制装裱图片在横版 A4 内的最大高度，确保图 + 图注完整落在一页内 */
+      .gallery-matte,
+      .gallery-matte-dark {
+        padding: 4px !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .gallery-img-wrap {
+        width: 100% !important;
+        max-height: 132mm !important;
+      }
+      .gallery-img-wrap.aspect-\[3\/4\] {
+        aspect-ratio: 4 / 4.4 !important;
+        max-height: 134mm !important;
+      }
+      /* 右侧次图与小图缩减高度以与左侧大图齐平 */
+      .lg\:col-span-4 .gallery-img-wrap {
+        max-height: 58mm !important;
+      }
+      .lg\:col-span-4 .space-y-10 > * + * {
+        margin-top: 4mm !important;
+      }
+      .lg\:col-span-4 .pb-8 {
+        padding-bottom: 4mm !important;
+      }
+      #garden-tea {
+        min-height: 210mm !important;
+        max-height: 210mm !important;
+        overflow: hidden !important;
+      }
+      #garden-tea .lg\:col-span-6 .gallery-img-wrap.aspect-\[3\/4\] {
+        aspect-ratio: 4 / 3.8 !important;
+        max-height: 118mm !important;
+        width: 100% !important;
+      }
+      #garden-tea .sm\:grid-cols-2 .gallery-img-wrap.aspect-\[3\/4\] {
+        aspect-ratio: 4 / 3.6 !important;
+        max-height: 55mm !important;
+        width: 100% !important;
+      }
+      #garden-tea .lg\:col-span-6 > .pt-4 {
+        padding-top: 2mm !important;
+      }
+      #garden-tea .lg\:col-span-6 > .pt-4 .gallery-img-wrap {
+        aspect-ratio: 16 / 9 !important;
+        max-height: 54mm !important;
+        width: 100% !important;
+      }
+      #garden-tea .space-y-12 > * + * {
+        margin-top: 3mm !important;
+      }
+      #garden-tea .space-y-8 > * + * {
+        margin-top: 3.5mm !important;
+      }
+      #garden-tea .pb-8 {
+        padding-bottom: 2.5mm !important;
+      }
+      #garden-tea p.mt-3 {
+        margin-top: 1.5mm !important;
+      }
+
+      /* 交付档案默认全部展开，紧凑清晰排布 */
+      #archive {
+        padding-bottom: 4mm !important;
+      }
+      #archive .pb-8 {
+        padding-bottom: 3mm !important;
+      }
+      #archive .py-3 {
+        padding-top: 2mm !important;
+        padding-bottom: 2mm !important;
+      }
+      .archive-item {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .archive-item:nth-child(3) {
+        break-before: page !important;
+        page-break-before: always !important;
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+        padding-top: 8mm !important;
+      }
+      .archive-trigger {
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+      tr {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .archive-collapse-grid {
+        display: block !important;
+        grid-template-rows: none !important;
+      }
+      .archive-collapse-inner {
+        overflow: visible !important;
+      }
+      .archive-icon {
+        display: none !important;
+      }
+      .archive-trigger {
+        padding-top: 3.5mm !important;
+        padding-bottom: 2.5mm !important;
+      }
+
+      #viewing {
+        padding: 18mm 14mm 12mm !important;
+        break-before: page;
+        page-break-before: always;
+        break-inside: avoid;
+      }
+      footer {
+        padding: 6mm 14mm !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-diamond-light selection:bg-prussian/15 selection:text-ink">
+
+  <!-- ==================== 顶部极简细线导航栏 ==================== -->
+  <header id="site-header" class="sticky top-0 z-40 transition-colors duration-300 bg-limestone/92 backdrop-blur-md hairline-b">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-14 h-14 sm:h-16 flex items-center justify-between">
+      <!-- 左侧建筑标识 -->
+      <a href="#hero" class="flex items-center gap-2.5 group">
+        <span class="font-serif text-[15px] sm:text-base tracking-[0.2em] text-ink font-normal">
+          中粮 <span class="text-oxblood font-display italic font-normal">·</span> 祥云国际生活区
+        </span>
+      </a>
+
+      <!-- 中部章节锚点 -->
+      <nav class="hidden md:flex items-center gap-8 lg:gap-11 text-[13px] tracking-[0.15em] text-taupe">
+        <a href="#floor1-public" class="hover:text-prussian transition-colors py-1">一层餐厨</a>
+        <a href="#floor1-private" class="hover:text-prussian transition-colors py-1">一层套房</a>
+        <a href="#basement-living" class="hover:text-prussian transition-colors py-1">地下会客</a>
+        <a href="#garden-tea" class="hover:text-prussian transition-colors py-1">阳光茶室</a>
+        <a href="#archive" class="hover:text-prussian transition-colors py-1">交付档案</a>
+      </nav>
+
+      <!-- 右侧克制边框按钮 + 移动端菜单键 -->
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#viewing"
+          class="inline-flex items-center justify-center px-4 sm:px-5 py-1.5 sm:py-2 rounded-sm border border-prussian/45 text-[12px] sm:text-[13px] tracking-[0.14em] text-prussian hover:border-prussian hover:bg-prussian hover:text-limestone transition-all duration-300"
+        >
+          预约看房
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="展开目录"
+          class="md:hidden p-2 rounded-sm border border-prussian/20 text-ink hover:bg-linen transition-colors"
+        >
+          <svg id="icon-menu-open" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M4 8h16M4 16h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端折叠章节抽屉 -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-limestone hairline-t px-5 py-5">
+      <div class="flex flex-col space-y-3 text-[13px] tracking-[0.15em] text-taupe">
+        <a href="#floor1-public" class="mobile-nav-link py-1.5 hover:text-prussian">I · 一层西厨与餐客厅</a>
+        <a href="#floor1-private" class="mobile-nav-link py-1.5 hover:text-prussian">II · 一层主卧与套房</a>
+        <a href="#basement-living" class="mobile-nav-link py-1.5 hover:text-prussian">III · 地下层会客厅与长桌</a>
+        <a href="#basement-retreat" class="mobile-nav-link py-1.5 hover:text-prussian">IV · 地下层影音与私密套房</a>
+        <a href="#garden-tea" class="mobile-nav-link py-1.5 hover:text-prussian">V · 花房拱廊与阳光茶室</a>
+        <a href="#archive" class="mobile-nav-link py-1.5 hover:text-prussian">VI · 装修与交付档案</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 首屏 (Hero Section)：全幅无边全景构图 ==================== -->
+  <!-- 严格全幅（上下左右零留白），上方约 70% 零遮挡，仅底部轻柔渐变与一行标题+一行事实+一个按钮 -->
+  <section id="hero" class="relative w-full h-[calc(100svh-3.5rem)] sm:h-[calc(100svh-4rem)] min-h-[520px] max-h-[960px] p-0 m-0 overflow-hidden bg-obsidian">
+    <img
+      id="photo-hero"
+      src="assets/photos/XN-005_web.jpg"
+      alt="北京顺义中粮祥云国际生活区一层实景：西厨岛台、圆桌餐厅与落地窗自然绿意"
+      class="w-full h-full object-cover object-center"
+    />
+
+    <!-- 仅覆盖底部约 30% 的轻柔渐变蒙层 -->
+    <div class="hero-whisper-scrim absolute inset-x-0 bottom-0 h-[33%] min-h-[168px] pointer-events-none"></div>
+
+    <!-- 底部极简画册落款：1 行标题 + 1 行关键事实 + 1 个预约看房按钮 -->
+    <div class="absolute inset-x-0 bottom-0 z-10 px-5 py-6 sm:px-10 sm:py-9 lg:px-16 lg:py-11">
+      <div class="max-w-[1380px] mx-auto flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-8">
+        <div class="space-y-2">
+          <h1 class="font-serif text-[21px] sm:text-[31px] lg:text-[38px] text-[#FBF8F3] font-light tracking-[0.06em] leading-snug drop-shadow-[0_1px_12px_rgba(0,0,0,0.3)]">
+            大师联袂定制·藏品级私享花园大平层
+          </h1>
+          <p class="text-[11.5px] sm:text-[13.5px] text-[#FBF8F3]/90 font-light tracking-[0.05em] leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
+            中粮·祥云国际生活区 · 1F + B1 双层花园大平层 · 建筑面积 593.16 平方米
+          </p>
+        </div>
+
+        <div class="shrink-0 pt-0.5 lg:pt-0">
+          <a
+            href="#viewing"
+            class="inline-flex items-center gap-2.5 px-6 py-2.5 sm:py-3 rounded-sm bg-[#F6F2EA]/95 text-prussian text-[12.5px] sm:text-[13px] tracking-[0.15em] hover:bg-[#F6F2EA] transition-all shadow-sm"
+          >
+            <span>预约看房</span>
+            <span class="text-oxblood text-base leading-none">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 微缩建筑平面随行导览 (Key Plan Floating Widget) ==================== -->
+  <!-- 依据真实《一层平面图.pdf》与《负一层平面图.pdf》绘制双层方位，滚动进入深炭 B1 章节时自动切换深色态 -->
+  <div
+    id="keyplan-floating"
+    class="fixed left-4 bottom-4 sm:left-7 sm:bottom-7 z-30 opacity-0 pointer-events-none translate-y-3 transition-all duration-500"
+    aria-label="微缩建筑平面随行导览"
+  >
+    <!-- 移动端折叠胶囊 -->
+    <button
+      id="keyplan-mobile-pill"
+      type="button"
+      class="lg:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-limestone/95 backdrop-blur-md hairline-border shadow-sm text-[12px] tracking-[0.1em] text-ink transition-colors duration-300"
+    >
+      <span class="w-1.5 h-1.5 rounded-full bg-oxblood"></span>
+      <span>平面导览 · <em id="keyplan-pill-label" class="not-italic text-brass">一层餐厨</em></span>
+    </button>
+
+    <!-- 桌面端常驻微缩双层平面卡片 -->
+    <div
+      id="keyplan-panel"
+      class="hidden lg:block w-[236px] rounded-sm bg-limestone/95 backdrop-blur-md hairline-border shadow-md p-3.5 transition-colors duration-300"
+    >
+      <div class="kp-divider flex items-center justify-between pb-2 mb-2 hairline-b">
+        <div>
+          <span class="kp-subtle block font-display text-[10px] tracking-[0.22em] uppercase text-taupe">KEY PLAN · 1F + B1</span>
+          <span id="keyplan-active-name" class="kp-title text-[12px] font-serif text-ink tracking-wider">I · 一层餐厨与起居</span>
+        </div>
+        <button
+          id="keyplan-collapse-btn"
+          type="button"
+          title="收起平面导览"
+          class="kp-subtle text-taupe hover:text-ink p-1 rounded text-xs leading-none"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- 依据一层与负一层平面图真实方位简化的 SVG 双层平面 -->
+      <svg viewBox="0 0 220 192" class="w-full h-auto select-none" role="img" aria-label="1F与B1双层平面方位简图">
+        <!-- 1F 一层（上） -->
+        <text class="kp-svg-floor" x="10" y="10" fill="#1A2C47" font-size="7.5" letter-spacing="1.4">1F · 地上层（面宽 21.0m）</text>
+        <rect class="kp-outline" x="10" y="14" width="200" height="68" rx="1.5" fill="none" stroke="rgba(26,44,71,0.28)" stroke-width="1.1" />
+
+        <!-- 1F 左半：父母卧 + 独立中厨 / 西厨 + 圆形餐厅与起居 -->
+        <g class="cursor-pointer keyplan-trigger" data-target="#floor1-public" data-zone="f1public">
+          <rect id="kp-zone-f1public" class="keyplan-zone is-active" x="56" y="14" width="154" height="36" />
+          <text class="kp-svg-label" x="133" y="35" text-anchor="middle" fill="#1C1B19" font-size="7.8" letter-spacing="0.8" pointer-events="none">中厨 · 西厨岛台 · 餐厅</text>
+        </g>
+
+        <!-- 1F 套房区：西侧父母卧 + 东南侧儿童房与主卧套房 -->
+        <g class="cursor-pointer keyplan-trigger" data-target="#floor1-private" data-zone="f1private">
+          <rect id="kp-zone-f1private" class="keyplan-zone" x="10" y="14" width="46" height="68" />
+          <rect id="kp-zone-f1private-east" class="keyplan-zone" x="128" y="50" width="82" height="32" />
+          <text class="kp-svg-label" x="33" y="51" text-anchor="middle" fill="#1C1B19" font-size="7.2" letter-spacing="0.5" pointer-events="none">父母房</text>
+          <text class="kp-svg-label" x="169" y="69" text-anchor="middle" fill="#1C1B19" font-size="7.5" letter-spacing="0.6" pointer-events="none">主卧 · 儿童房</text>
+        </g>
+        <!-- 1F 门厅/楼梯静默区 -->
+        <rect x="56" y="50" width="72" height="32" fill="rgba(148,120,82,0.06)" stroke="rgba(148,120,82,0.2)" stroke-width="0.7" />
+        <text class="kp-svg-label" x="92" y="69" text-anchor="middle" fill="#686259" font-size="7" pointer-events="none">楼梯走廊</text>
+
+        <!-- 楼层分割虚线 -->
+        <line x1="10" y1="92" x2="210" y2="92" stroke="rgba(148,120,82,0.32)" stroke-width="0.9" stroke-dasharray="3,3" />
+
+        <!-- B1 地下层（下） -->
+        <text class="kp-svg-floor" x="10" y="104" fill="#947852" font-size="7.5" letter-spacing="1.4">B1 · 地下层（总宽 24.1m）</text>
+        <rect class="kp-outline" x="10" y="108" width="200" height="74" rx="1.5" fill="none" stroke="rgba(26,44,71,0.28)" stroke-width="1.1" />
+
+        <!-- B1 北侧花园茶室与花房拱廊 -->
+        <g class="cursor-pointer keyplan-trigger" data-target="#garden-tea" data-zone="gardentea">
+          <rect id="kp-zone-gardentea" class="keyplan-zone" x="38" y="108" width="82" height="24" />
+          <text class="kp-svg-label" x="79" y="123" text-anchor="middle" fill="#1C1B19" font-size="7.4" letter-spacing="0.6" pointer-events="none">茶室 · 花房</text>
+        </g>
+
+        <!-- B1 东侧会客厅 + 长桌区 -->
+        <g class="cursor-pointer keyplan-trigger" data-target="#basement-living" data-zone="b1living">
+          <rect id="kp-zone-b1living" class="keyplan-zone" x="120" y="108" width="90" height="44" />
+          <text class="kp-svg-label" x="165" y="133" text-anchor="middle" fill="#1C1B19" font-size="7.8" letter-spacing="0.6" pointer-events="none">会客厅 · 长桌</text>
+        </g>
+
+        <!-- B1 影音多功能区 + 榻榻米 + 卧室二 -->
+        <g class="cursor-pointer keyplan-trigger" data-target="#basement-retreat" data-zone="b1retreat">
+          <rect id="kp-zone-b1retreat" class="keyplan-zone" x="38" y="132" width="82" height="26" />
+          <rect id="kp-zone-b1retreat-east" class="keyplan-zone" x="120" y="152" width="90" height="30" />
+          <text class="kp-svg-label" x="79" y="148" text-anchor="middle" fill="#1C1B19" font-size="7.2" letter-spacing="0.5" pointer-events="none">影音 · 榻榻米</text>
+          <text class="kp-svg-label" x="165" y="170" text-anchor="middle" fill="#1C1B19" font-size="7.4" letter-spacing="0.6" pointer-events="none">储物 · 卧室二</text>
+        </g>
+
+        <!-- B1 西侧家政/设备静默区 -->
+        <rect x="10" y="108" width="28" height="74" fill="rgba(148,120,82,0.06)" stroke="rgba(148,120,82,0.2)" stroke-width="0.7" />
+        <text class="kp-svg-label" x="24" y="148" text-anchor="middle" fill="#686259" font-size="6.5" pointer-events="none">服务</text>
+
+        <!-- 采光天窗与落地窗金色标记 -->
+        <line x1="128" y1="14" x2="206" y2="14" stroke="#947852" stroke-width="2" />
+        <line x1="42" y1="108" x2="116" y2="108" stroke="#C6A878" stroke-width="2" />
+      </svg>
+
+      <div class="kp-subtle mt-2 flex items-center justify-between text-[10px] text-taupe tracking-wider">
+        <span>轻触分区平滑跳转</span>
+        <span class="text-brass">━ 采光面 / 天窗</span>
+      </div>
+    </div>
+
+    <!-- 桌面端收起后的重开按钮 -->
+    <button
+      id="keyplan-reopen-btn"
+      type="button"
+      class="hidden items-center gap-2 px-3.5 py-2 rounded-full bg-limestone/95 backdrop-blur-md hairline-border shadow-sm text-[12px] tracking-[0.1em] text-ink hover:border-brass transition-colors"
+    >
+      <span class="w-1.5 h-1.5 rounded-full bg-oxblood"></span>
+      <span>展开平面导览</span>
+    </button>
+  </div>
+
+  <!-- ==================== 主展示区：画册级双层空间叙事 ==================== -->
+  <main>
+    <div id="spatial-monograph">
+
+      <!-- 序言导引：大留白建筑题记（方案 A/B 暖石灰岩菱形底纹） -->
+      <section class="py-24 sm:py-32 lg:py-40 px-6 sm:px-10 bg-diamond-light">
+        <div class="max-w-3xl mx-auto text-center reveal-block">
+          <p class="font-display italic text-xs sm:text-sm tracking-[0.28em] text-prussian uppercase">
+            A Quiet Architectural Monograph
+          </p>
+          <p class="mt-7 font-serif text-lg sm:text-[23px] text-ink font-light leading-[2.05] tracking-[0.04em]">
+            由阿那亚核心设计师联袂尚层装饰团队操刀，在中粮·祥云国际生活区双层花园大平层内，以欧洲古董孤品与国际一线设计家具，建构一处兼具建筑尺度与时间沉淀的私享居所。
+          </p>
+          <div class="mt-11 flex items-center justify-center gap-3.5">
+            <span class="w-10 h-px bg-prussian/35"></span>
+            <span class="w-1.5 h-1.5 rotate-45 border border-oxblood"></span>
+            <span class="w-10 h-px bg-prussian/35"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================
+           第一章 · 一层 · 西厨、中厨与餐客厅（方案 A/B 浅古董亚麻菱形底纹）
+           ======================================================================== -->
+      <section
+        id="floor1-public"
+        data-chapter-zone="f1public"
+        data-chapter-label="I · 一层餐厨与起居"
+        data-theme-mode="light"
+        class="py-24 sm:py-32 lg:py-44 bg-diamond-linen hairline-t"
+      >
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+
+          <!-- 章节眉题 -->
+          <div class="reveal-block mb-12 sm:mb-20 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.26em] uppercase text-oxblood block">
+                Chapter I — 1F Kitchen, Dining &amp; Living
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl lg:text-[35px] text-ink font-light mt-2 tracking-[0.06em]">
+                一层 · 中西双厨与餐客厅
+              </h2>
+            </div>
+            <span class="font-display italic text-sm text-prussian/80 tracking-widest">Ground Floor · Open Daylight Axis</span>
+          </div>
+
+          <!-- 第一排：左侧大尺度全景主图（含精准 + 家具注脚） + 右侧 2 个核心建筑数字与餐厅古董柜特写 -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+            <!-- 1F 西厨岛台朝向起居室全景 (占 8 列) -->
+            <div class="lg:col-span-8 reveal-block hotspot-group">
+              <div class="gallery-matte rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-linen">
+                  <img
+                    id="photo-f1-main"
+                    src="assets/photos/XN-024-5_web.jpg"
+                    alt="一层西厨实木岛台、铁艺中厨隔断、起居与餐厅落地窗全景"
+                    class="w-full h-full object-cover"
+                  />
+
+                  <!-- 精准对应画面中的 Moooi Carbon Bar Stool -->
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="Moooi · Carbon Bar Stool 碳纤维吧凳（1F 西厨吧台 · 2 件），轻盈几何编织结构配温润实木岛台。"
+                    style="left: 60%; top: 76%;"
+                    aria-label="查看 Moooi 碳纤维吧凳注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <!-- 精准对应窗侧的 NEMO PARLIAMENT 落地灯 -->
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="NEMO · PARLIAMENT 落地灯（1F 餐厅区 · 1 件），黑黄双色灯罩设计，柔和照亮窗侧阅读角。"
+                    style="left: 58.5%; top: 47%;"
+                    aria-label="查看 NEMO 落地灯注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <!-- 精准对应左侧的欧洲古董木雕大柜 -->
+                  <button
+                    type="button"
+                    data-note-code="Note 03"
+                    data-note-text="欧洲古董实木雕花大柜 · 屋主与阿那亚主理人同批淘选的欧洲古董家具，立于西厨水磨石地面一侧。"
+                    style="left: 8.5%; top: 58%;"
+                    aria-label="查看欧洲古董木雕大柜注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 轻触 + 后展开的家具注脚抽屉 -->
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-5 py-3.5 rounded-sm bg-limestone/95 hairline-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="hotspot-note-display flex items-start sm:items-center gap-3.5 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-oxblood text-sm shrink-0">Note 01</span>
+                      <p class="hotspot-note-text text-[13px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                    <span class="text-[11px] text-taupe tracking-[0.1em] shrink-0">再次点击 × 收起</span>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                1F 西厨岛台与起居窗景 · 轻触图中 + 查看家具与灯具明细
+              </p>
+            </div>
+
+            <!-- 右侧叙事栏：仅保留 2 个图纸实测尺度数字 + 白描 + 餐厅古董展示柜局部 (占 4 列) -->
+            <div class="lg:col-span-4 lg:pt-4 flex flex-col justify-between space-y-10 reveal-block">
+              <div class="grid grid-cols-2 gap-6 pb-8 hairline-b">
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    21.0<span class="text-2xl sm:text-3xl ml-0.5 text-brass">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    一层建筑总面宽
+                  </span>
+                </div>
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    5.8<span class="text-2xl sm:text-3xl ml-0.5 text-brass">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    餐客厅南北进深
+                  </span>
+                </div>
+              </div>
+
+              <p class="font-serif text-[15px] sm:text-base text-ink/85 font-light leading-[2.05] tracking-[0.03em]">
+                超宽楼间距赋予室内毫无遮挡的开阔视野与充沛采光。全屋地面铺设原装进口木地板，定制收纳柜体与铁艺玻璃隔断严丝合缝，衬托欧洲古董家具的典雅轮廓。
+              </p>
+
+              <!-- 餐厅古董展示柜与吊灯特写 -->
+              <div class="pt-2 sm:w-4/5 lg:w-full hotspot-group">
+                <div class="gallery-matte rounded-sm">
+                  <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-limestone">
+                    <img
+                      src="assets/photos/XN-003_web.jpg"
+                      alt="一层餐厅欧洲古董三门雕刻展示柜、花卉吊灯与圆形玻璃餐桌"
+                      class="w-full h-full object-cover"
+                    />
+
+                    <button
+                      type="button"
+                      data-note-code="Note 01"
+                      data-note-text="欧洲古董雕刻玻璃展示柜 · 螺旋立柱配三扇椭圆形雕花玻璃门扉，立于餐厅主轴背景墙前。"
+                      style="left: 46%; top: 53%;"
+                      aria-label="查看餐厅古董展示柜注脚"
+                      class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                    >
+                      <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      data-note-code="Note 02"
+                      data-note-text="欧洲古董花卉黄铜吊灯 · 与圆形玻璃餐桌及古董藤编靠背餐椅围合日常聚餐区。"
+                      style="left: 38%; top: 20%;"
+                      aria-label="查看古董吊灯注脚"
+                      class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                    >
+                      <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="hotspot-note-drawer">
+                  <div class="hotspot-note-drawer-inner">
+                    <div class="px-4 py-3 rounded-sm bg-limestone/95 hairline-border">
+                      <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                        <span class="hotspot-note-code font-display italic text-oxblood text-xs shrink-0 pt-0.5">Note 01</span>
+                        <p class="hotspot-note-text text-[12.5px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="mt-2.5 text-[11.5px] text-taupe tracking-[0.08em]">
+                  局部 · 1F 餐厅古董雕刻展示柜与古董花卉吊灯（轻触 + 查看）
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 第二排：非对称双图（西厨正立面与铁艺隔断 + 餐厅落地窗与 NEMO 落地灯） -->
+          <div class="mt-20 lg:mt-32 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="md:col-span-5 reveal-block hotspot-group">
+              <div class="gallery-matte rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-limestone">
+                  <img
+                    src="assets/photos/XN-024-1_web.jpg"
+                    alt="一层西厨实木岛台正立面、两把 Moooi 碳纤维吧凳与铁艺玻璃隔断门"
+                    class="w-full h-full object-cover"
+                  />
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="Moooi · Carbon Bar Stool 碳纤维吧凳（1F 西厨吧台 · 共 2 件），轻量化结构易于日常移动。"
+                    style="left: 36%; top: 68%;"
+                    aria-label="查看 Moooi 吧凳注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="专业铁艺团队量身定制的金属线条玻璃隔断门 · 在中厨与西厨之间兼顾通透采光与独立封闭。"
+                    style="left: 69%; top: 47%;"
+                    aria-label="查看定制铁艺隔断门注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-4 py-3 rounded-sm bg-limestone/95 hairline-border">
+                    <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-oxblood text-xs shrink-0 pt-0.5">Note 01</span>
+                      <p class="hotspot-note-text text-[12.5px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                1F 西厨岛台与定制铁艺玻璃隔断门（轻触 + 查看）
+              </p>
+            </div>
+
+            <div class="md:col-span-7 md:pt-10 reveal-block hotspot-group">
+              <div class="gallery-matte rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-limestone">
+                  <img
+                    src="assets/photos/XN-006_web.jpg"
+                    alt="一层餐厅圆形玻璃桌、落地纱帘窗景与窗边 NEMO Parliament 落地灯"
+                    class="w-full h-full object-cover"
+                  />
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="NEMO · PARLIAMENT 落地灯（1F 餐厅区 · 1 件），位于窗侧起居沙发旁，提供层次柔和的局部光晕。"
+                    style="left: 5%; top: 42%;"
+                    aria-label="查看 NEMO Parliament 落地灯注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="圆形透明玻璃转盘餐桌配古董藤编靠背餐椅 · 面向大面积落地窗引入花园四季景致。"
+                    style="left: 60%; top: 68%;"
+                    aria-label="查看餐厅餐桌椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-4 py-3 rounded-sm bg-limestone/95 hairline-border">
+                    <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-oxblood text-xs shrink-0 pt-0.5">Note 01</span>
+                      <p class="hotspot-note-text text-[12.5px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                1F 餐厅与起居采光面 · 纱帘外可见低密园区绿意（轻触 + 查看）
+              </p>
+            </div>
+          </div>
+
+          <!-- 第三排：独立中厨实拍 + 午后树影与 Cassina 红色单椅 -->
+          <div class="mt-20 lg:mt-32 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="md:col-span-6 reveal-block">
+              <div class="gallery-matte rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-limestone">
+                  <img
+                    src="assets/photos/XN-008_web.jpg"
+                    alt="一层独立中厨：白色竖条瓷砖墙面、中央操作台、嵌入式厨电与双窗绿景"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                1F 独立中厨 · 竖条釉面饰面瓷砖、嵌入式厨电与双开采光窗
+              </p>
+            </div>
+
+            <div class="md:col-span-6 md:pt-14 reveal-block hotspot-group">
+              <div class="gallery-matte rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-limestone">
+                  <img
+                    src="assets/photos/XN-004_web.jpg"
+                    alt="一层午后阳光斜射墙面：红色 Cassina Zig Zag 单椅、古董立式烛台与雕花柜"
+                    class="w-full h-full object-cover"
+                  />
+                  <button
+                    type="button"
+                    data-pin-accent="oxblood"
+                    data-note-code="Note 01"
+                    data-note-text="Cassina · 280 ZIG ZAG 单椅（型号 280 12 · 1 件），折线几何红漆实木经典单椅，与原装进口木地板形成鲜明视觉节奏。"
+                    style="left: 32%; top: 75%;"
+                    aria-label="查看 Cassina Zig Zag 单椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-oxblood/92 text-limestone border border-limestone/85 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="古董铜制立式烛台与欧洲雕花展示柜 · 午后窗影沿环保艺术涂料墙面缓缓推移。"
+                    style="left: 50%; top: 58%;"
+                    aria-label="查看古董烛台与雕花柜注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-4 py-3 rounded-sm bg-limestone/95 hairline-border">
+                    <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-oxblood text-xs shrink-0 pt-0.5">Note 01</span>
+                      <p class="hotspot-note-text text-[12.5px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                局部 · 午后窗影中的 Cassina 280 ZIG ZAG 单椅与古董烛台（轻触 + 查看）
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================================
+           第二章 · 一层 · 主卧与套房私密区（方案 A/B 暖石灰岩菱形底纹）
+           ======================================================================== -->
+      <section
+        id="floor1-private"
+        data-chapter-zone="f1private"
+        data-chapter-label="II · 一层主卧与套房"
+        data-theme-mode="light"
+        class="py-24 sm:py-32 lg:py-44 bg-diamond-light hairline-t"
+      >
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+
+          <div class="reveal-block mb-12 sm:mb-20 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.26em] uppercase text-oxblood block">
+                Chapter II — 1F Principal Suite &amp; Private Quarters
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl lg:text-[35px] text-ink font-light mt-2 tracking-[0.06em]">
+                一层 · 主卧套房与私密动线
+              </h2>
+            </div>
+            <span class="font-display italic text-sm text-prussian/80 tracking-widest">Three En-Suite Bedrooms</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+            <!-- 左侧：主卧玄关、古董梳妆斗柜与主卫穿廊实拍 (占 7 列) -->
+            <div class="lg:col-span-7 space-y-8 reveal-block">
+              <div class="gallery-matte rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-linen">
+                  <img
+                    id="photo-f1-suite"
+                    src="assets/photos/XN-023_web.jpg"
+                    alt="一层主卧套房玄关穿廊：欧洲古董胡桃木斗柜、雕花金框镜、卧室与大理石台盆主卫"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="font-serif text-[15px] sm:text-base text-ink/85 font-light leading-[2.05] tracking-[0.03em] max-w-2xl">
+                一层东西两侧各自独立成套：东南侧为主卧套房与儿童房，西侧为带独立衣帽间及浴缸的父母房。主卧以独立门厅与古董雕花梳妆斗柜缓冲入室动线，主卧配置 POLTRONA FRAU GranTorino 马鞍皮双人床，父母房与儿童房分别配置 MAXALTO 双人床与 VITRA、FLOS 书桌照明序列。
+              </p>
+            </div>
+
+            <!-- 右侧：2 个核心建筑尺度数字 + 铁艺走廊门框视角 (占 5 列) -->
+            <div class="lg:col-span-5 lg:pt-4 space-y-10 reveal-block">
+              <div class="grid grid-cols-2 gap-6 pb-8 hairline-b">
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    3<span class="text-2xl sm:text-3xl ml-1 text-brass">套房</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    主卧 · 父母房 · 儿童房独立卫浴
+                  </span>
+                </div>
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    7.2<span class="text-2xl sm:text-3xl ml-0.5 text-brass">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    主卧套房总面宽（含主卫）
+                  </span>
+                </div>
+              </div>
+
+              <div>
+                <div class="gallery-matte rounded-sm">
+                  <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-linen">
+                    <img
+                      src="assets/photos/XN-001_web.jpg"
+                      alt="一层门廊铁艺框景看向西厨岛台、古董木柜与楼梯几何装饰墙"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+                <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                  1F 洄游动线 · 穿过深色门框望向西厨水磨石地面与下行楼梯廊墙
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================
+           第三章 · 地下层 · 会客厅与长桌画廊（方案 D：深炭墨 + 香槟古铜菱形纹样）
+           ======================================================================== -->
+      <section
+        id="basement-living"
+        data-chapter-zone="b1living"
+        data-chapter-label="III · 地下会客与长桌"
+        data-theme-mode="dark"
+        class="py-24 sm:py-36 lg:py-48 bg-diamond-dark text-obsidian-ink hairline-dark-t"
+      >
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+
+          <!-- 章节眉题 -->
+          <div class="reveal-block mb-12 sm:mb-20 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.28em] uppercase text-brass-light block">
+                Chapter III — B1 Gallery Lounge &amp; Long Table
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl lg:text-[36px] text-obsidian-ink font-light mt-2 tracking-[0.07em]">
+                地下层 · 会客厅与长桌画廊
+              </h2>
+            </div>
+            <span class="font-display italic text-sm text-obsidian-muted tracking-widest">Lower Level · Clerestory Light</span>
+          </div>
+
+          <!-- 第一排（反向非对称）：左侧 2 个图纸尺度数字 + 白描 + 蓝沙发俯视特写；右侧 B1 会客厅全景主图 -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+            <!-- 左侧叙事与局部特写 (占 4 列) -->
+            <div class="lg:col-span-4 order-2 lg:order-1 lg:pt-4 space-y-10 reveal-block">
+              <div class="grid grid-cols-2 gap-6 pb-8 hairline-dark-b">
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-obsidian-ink font-light tracking-tight">
+                    24.1<span class="text-2xl sm:text-3xl ml-0.5 text-brass-light">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-obsidian-muted">
+                    地下层建筑总面宽
+                  </span>
+                </div>
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-obsidian-ink font-light tracking-tight">
+                    5.9<span class="text-2xl sm:text-3xl ml-0.5 text-brass-light">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-obsidian-muted">
+                    会客厅开阔进深
+                  </span>
+                </div>
+              </div>
+
+              <p class="font-serif text-[15px] sm:text-base text-obsidian-ink/85 font-light leading-[2.05] tracking-[0.03em]">
+                拾级步入地下层，高窗将自然天光与树影垂直引入暗红工字钢梁下方的暖黄背景墙。六件式深蓝模块沙发围合老木茶几，与一侧的长桌区、观景吧台及古董立柜共同构成可静谈亦可雅集的起居画廊。
+              </p>
+
+              <!-- 蓝沙发与老木茶几画册细节图 -->
+              <div class="pt-2 sm:w-4/5 lg:w-full">
+                <div class="gallery-matte-dark rounded-sm">
+                  <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian-elevated">
+                    <img
+                      src="assets/photos/XN-011_web.jpg"
+                      alt="地下层会客厅俯视特写：深蓝模块沙发与双拼老木茶几、艺术画册陈设"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+                <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                  局部 · 深蓝模块沙发肌理与老木双拼茶几
+                </p>
+              </div>
+            </div>
+
+            <!-- 右侧：B1 会客厅全景主图 + 3 个精准 + 注脚 (占 8 列) -->
+            <div class="lg:col-span-8 order-1 lg:order-2 reveal-block hotspot-group">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian-elevated">
+                  <img
+                    id="photo-b1-main"
+                    src="assets/photos/XN-012_web.jpg"
+                    alt="地下层会客厅全景：蓝色模块沙发、Moooi Smoke 吊灯、暗红钢梁与欧洲古董立柜"
+                    class="w-full h-full object-cover"
+                  />
+
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="B&amp;B Italia · Camaleonda，Mario Bellini 于 1970 年设计的经典模块化沙发系统（CM96B_TS1 + CM66P×2 + CM96TPD + CM96TPS + CM96PQ，6 件组合 · 同款沙发布），位于 B1 会客区核心。"
+                    style="left: 48%; top: 82%;"
+                    aria-label="查看深蓝模块沙发注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="Moooi · Smoke Chandelier 吊灯（B1 会客区 · 1 件），炭黑手工质感枝形灯体，呼应建筑暗红钢梁与高挑天花。"
+                    style="left: 47%; top: 27%;"
+                    aria-label="查看 Moooi Smoke 吊灯注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-note-code="Note 03"
+                    data-note-text="Poltrona Frau · Lyra Armchair 单人沙发（型号 5144111 · B1 会客区 · 1 件），置于花鸟手绘折叠屏风前。"
+                    style="left: 32%; top: 55%;"
+                    aria-label="查看 Poltrona Frau 单人沙发注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-5 py-3.5 rounded-sm bg-obsidian-elevated/95 hairline-dark-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="hotspot-note-display flex items-start sm:items-center gap-3.5 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-brass-light text-sm shrink-0">Note 01</span>
+                      <p class="hotspot-note-text text-[13px] text-obsidian-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                    <span class="text-[11px] text-obsidian-muted tracking-[0.1em] shrink-0">再次点击 × 收起</span>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 会客厅全景 · 轻触图中 + 查看进口家具与灯具明细
+              </p>
+            </div>
+          </div>
+
+          <!-- 第二排：B1 对角纵深全景（Moooi Smoke 餐椅 + VITRA 软木边几 + Monster 吧椅） + 高窗光影古董柜竖幅 -->
+          <div class="mt-20 lg:mt-32 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="md:col-span-7 reveal-block hotspot-group">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian-elevated">
+                  <img
+                    src="assets/photos/XN-014_web.jpg"
+                    alt="地下层空间纵深全景：长桌区、观景吧台、蓝色模块沙发区与高窗自然光"
+                    class="w-full h-full object-cover"
+                  />
+
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="Moooi · Smoke Dining Chair 餐椅（型号 8718282338958 · B1 长桌区 · 1 件），炭烧木框架搭配黑色真皮软包。"
+                    style="left: 46%; top: 75%;"
+                    aria-label="查看 Moooi Smoke 餐椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="VITRA · Cork Family 软木边几（Model D &amp; Model E · 各 1 件），天然实心软木车削成型，质感温润轻便。"
+                    style="left: 76%; top: 66%;"
+                    aria-label="查看 VITRA 软木边几注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-note-code="Note 03"
+                    data-note-text="Moooi · Monster Barstool 吧椅（型号 PMONSBAXHIV，高款坐面高 76H · B1 会客区 · 共 2 件），置于长桌北侧吧台。"
+                    style="left: 29%; top: 56%;"
+                    aria-label="查看 Moooi Monster 吧椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-5 py-3.5 rounded-sm bg-obsidian-elevated/95 hairline-dark-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="hotspot-note-display flex items-start sm:items-center gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-brass-light text-sm shrink-0">Note 01</span>
+                      <p class="hotspot-note-text text-[13px] text-obsidian-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                    <span class="text-[11px] text-obsidian-muted tracking-[0.1em] shrink-0">再次点击 × 收起</span>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 长桌宴饮与会客纵深轴线（轻触 + 查看家具型号）
+              </p>
+            </div>
+
+            <div class="md:col-span-5 reveal-block">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[3/4] bg-obsidian-elevated">
+                  <img
+                    src="assets/photos/XN-013_web.jpg"
+                    alt="地下层高窗引入自然阳光，树影落在欧洲古董高柜与彩绘瓷砖边几上"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 高窗自然光 · 树影斜映于欧洲古董立柜与彩绘釉面边几
+              </p>
+            </div>
+          </div>
+
+          <!-- 第三排：长桌对称全景（含 NEMO 红色壁灯精准定位） + KNOLL 1725 Planer 扶手椅阳光特写 -->
+          <div class="mt-20 lg:mt-32 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="md:col-span-7 md:pt-8 reveal-block hotspot-group">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[16/10.5] bg-obsidian-elevated">
+                  <img
+                    src="assets/photos/XN-009_web.jpg"
+                    alt="地下层长桌对称全景：左侧观景吧台与右侧走廊红色 NEMO 壁灯"
+                    class="w-full h-full object-cover"
+                  />
+
+                  <button
+                    type="button"
+                    data-pin-accent="oxblood"
+                    data-note-code="Note 01"
+                    data-note-text="NEMO · APPLIQUE À VOLET PIVOTANT PLIÉ 壁灯（B1 楼梯正对墙面 · 1 件），可转动折翼金属挡板营造雕塑感上下洗墙光。"
+                    style="left: 86%; top: 38%;"
+                    aria-label="查看 NEMO 红色壁灯注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-oxblood/92 text-obsidian-ink border border-brass-light/85 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-note-code="Note 02"
+                    data-note-text="Moooi · Smoke Dining Chair 餐椅（型号 8718282338958 · 1 件）与原木长桌、软包长凳围合聚餐与工作台面。"
+                    style="left: 72%; top: 68%;"
+                    aria-label="查看长桌与 Smoke 餐椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-4 py-3 rounded-sm bg-obsidian-elevated/95 hairline-dark-border">
+                    <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-brass-light text-xs shrink-0 pt-0.5">Note 01</span>
+                      <p class="hotspot-note-text text-[12.5px] text-obsidian-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 长桌会客区与右侧水磨石廊厅（轻触 + 查看 NEMO 壁灯与餐椅）
+              </p>
+            </div>
+
+            <div class="md:col-span-5 reveal-block hotspot-group">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="relative gallery-img-wrap rounded-sm aspect-[3/4] bg-obsidian-elevated">
+                  <img
+                    src="assets/photos/XN-010_web.jpg"
+                    alt="阳光斜照下的 KNOLL 1725 Planer 金属线框黄色扶手椅与古董边桌"
+                    class="w-full h-full object-cover"
+                  />
+                  <button
+                    type="button"
+                    data-note-code="Note 01"
+                    data-note-text="KNOLL · 1725 Planer Armchair 扶手椅（型号 1725 A / CAT A 图片色 · 1 件），弧形金属丝网底座搭配明黄软包坐垫。"
+                    style="left: 34%; top: 70%;"
+                    aria-label="查看 KNOLL 扶手椅注脚"
+                    class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/88 text-brass-light border border-brass-light/80 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                  >
+                    <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                  </button>
+                </div>
+              </div>
+              <div class="hotspot-note-drawer">
+                <div class="hotspot-note-drawer-inner">
+                  <div class="px-4 py-3 rounded-sm bg-obsidian-elevated/95 hairline-dark-border">
+                    <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                      <span class="hotspot-note-code font-display italic text-brass-light text-xs shrink-0 pt-0.5">Note 01</span>
+                      <p class="hotspot-note-text text-[12.5px] text-obsidian-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                局部 · 斜阳中的 KNOLL 1725 Planer 扶手椅与古董高脚边桌（轻触 + 查看）
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================================
+           第四章 · 地下层 · 影音、楼梯与私密客套（方案 D 交替底：暖深褐黑）
+           ======================================================================== -->
+      <section
+        id="basement-retreat"
+        data-chapter-zone="b1retreat"
+        data-chapter-label="IV · 影音与地下套房"
+        data-theme-mode="dark"
+        class="py-24 sm:py-32 lg:py-44 bg-diamond-dark-alt text-obsidian-ink hairline-dark-t"
+      >
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+
+          <div class="reveal-block mb-12 sm:mb-20 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.28em] uppercase text-brass-light block">
+                Chapter IV — B1 Cinema, Study &amp; Guest Suite
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl lg:text-[35px] text-obsidian-ink font-light mt-2 tracking-[0.07em]">
+                地下层 · 多功能影音、书房与客套
+              </h2>
+            </div>
+            <span class="font-display italic text-sm text-obsidian-muted tracking-widest">Acoustic Calm &amp; Vertical Circulation</span>
+          </div>
+
+          <!-- 2 个核心空间指标横条 -->
+          <div class="reveal-block mb-12 lg:mb-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-end pb-8 hairline-dark-b">
+            <div class="md:col-span-5 grid grid-cols-2 gap-6">
+              <div>
+                <span class="block font-display text-4xl sm:text-5xl text-obsidian-ink font-light tracking-tight">
+                  3.8<span class="text-2xl sm:text-3xl ml-0.5 text-brass-light">m</span>
+                </span>
+                <span class="block mt-2 text-xs tracking-[0.09em] text-obsidian-muted">
+                  榻榻米书房开间
+                </span>
+              </div>
+              <div>
+                <span class="block font-display text-4xl sm:text-5xl text-obsidian-ink font-light tracking-tight">
+                  B1<span class="text-2xl sm:text-3xl ml-1 text-brass-light">客套</span>
+                </span>
+                <span class="block mt-2 text-xs tracking-[0.09em] text-obsidian-muted">
+                  独立卧室二与下沉浴缸卫浴
+                </span>
+              </div>
+            </div>
+            <p class="md:col-span-7 font-serif text-[15px] text-obsidian-ink/82 font-light leading-[2.0] tracking-[0.03em]">
+              地下层动静分明：西侧规划多功能影音室与独立保姆套房（保姆卧 + 保姆卫）、独立工人用房/家政洗衣房及设备间；中部以铁艺玻璃移门界定榻榻米书房（配置 Moooi Nut 扶手椅、脚凳及 Urbanhike 角几）；东南侧另设独立卧室二（配置 B&amp;B Italia Tufty-Bed 双人床）及步入式大型储物间。
+            </p>
+          </div>
+
+          <!-- 第一排：影音室 + 下沉式粉砖浴缸卫浴 -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="lg:col-span-7 reveal-block">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian">
+                  <img
+                    src="assets/photos/XN-020_web.jpg"
+                    alt="地下层多功能影音室：穿孔声学吸音墙面、深蓝吸音天花、投影幕布与圆形洞窗"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 多功能影音室 · 穿孔声学壁板与深蓝吸音天花，端墙圆形洞窗直望阳光茶室
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 lg:pt-12 reveal-block">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian">
+                  <img
+                    src="assets/photos/XN-022_web.jpg"
+                    alt="地下层卧室二卫生间：粉色马赛克下沉浴缸、灰色水磨石大板墙面与实木推拉窗扇"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 卧室二卫浴 · 粉色马赛克下沉式泡池、灰调水磨石墙面与实木推拉采光窗
+              </p>
+            </div>
+          </div>
+
+          <!-- 第二排：1F-B1 实木楼梯与铁艺书房隔断 + B1 长桌铁艺隔断细节 -->
+          <div class="mt-20 lg:mt-32 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="lg:col-span-7 reveal-block">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-obsidian">
+                  <img
+                    src="assets/photos/XN-021_web.jpg"
+                    alt="连接一层与地下层的实木楼梯、水磨石过厅与右侧铁艺玻璃榻榻米书房隔断"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                1F ↔ B1 实木直跑楼梯与右侧定制铁艺玻璃榻榻米书房
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 lg:pt-8 reveal-block">
+              <div class="gallery-matte-dark rounded-sm">
+                <div class="gallery-img-wrap rounded-sm aspect-[3/4] bg-obsidian">
+                  <img
+                    src="assets/photos/XN-024-2_web.jpg"
+                    alt="地下层楼梯过厅旁长桌区、复古玻璃吊灯与铁艺方格磨砂隔断"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <p class="mt-3 text-[11.5px] text-obsidian-muted tracking-[0.08em]">
+                B1 楼梯过厅与铁艺方格隔断 · 复古黄铜玻璃吊灯与 Moooi Smoke 餐椅局部
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================================
+           第五章 · 花房拱廊与全景阳光茶室（重返方案 A/B 暖石灰岩天光明调）
+           ======================================================================== -->
+      <section
+        id="garden-tea"
+        data-chapter-zone="gardentea"
+        data-chapter-label="V · 花房与阳光茶室"
+        data-theme-mode="light"
+        class="py-24 sm:py-36 lg:py-48 bg-diamond-light text-ink hairline-t"
+      >
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+
+          <div class="reveal-block mb-12 sm:mb-20 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.26em] uppercase text-oxblood block">
+                Chapter V — Conservatory &amp; Skylit Tea Room
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl lg:text-[36px] text-ink font-light mt-2 tracking-[0.06em]">
+                花房拱廊 · 全景阳光茶室
+              </h2>
+            </div>
+            <span class="font-display italic text-sm text-prussian/80 tracking-widest">Calibrated Skylight &amp; Private Garden</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+            <!-- 左侧：全景阳光茶室竖幅主图（含精准 + 注脚） (占 6 列) -->
+            <div class="lg:col-span-6 space-y-8 reveal-block hotspot-group">
+              <div>
+                <div class="gallery-matte rounded-sm">
+                  <div class="relative gallery-img-wrap rounded-sm aspect-[3/4] bg-linen">
+                    <img
+                      id="photo-garden-tea"
+                      src="assets/photos/XN-017_web.jpg"
+                      alt="全景玻璃天窗阳光茶室：定制采光玻璃顶、古董黄铜烛台吊灯与原木藤编茶桌椅"
+                      class="w-full h-full object-cover"
+                    />
+
+                    <button
+                      type="button"
+                      data-note-code="Note 01"
+                      data-note-text="拆除开发商原有阳光房并整体重新设计施工 · 配套威卢克斯（VELUX）电动天窗，让自然光线随时间推移在茶室墙面形成细腻变化。"
+                      style="left: 50%; top: 16%;"
+                      aria-label="查看全景天窗注脚"
+                      class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                    >
+                      <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      data-note-code="Note 02"
+                      data-note-text="古董黄铜烛台吊灯与原木藤编茶桌椅 · 毗邻私家入户花园，将室外树影与天光引入茶席。"
+                      style="left: 85%; top: 34%;"
+                      aria-label="查看古董黄铜吊灯注脚"
+                      class="craft-note-pin craft-hotspot absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-limestone/92 text-prussian border border-prussian/35 flex items-center justify-center text-sm font-light transition-all duration-300 hover:scale-110"
+                    >
+                      <span class="pin-symbol transition-transform duration-300 inline-block">+</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="hotspot-note-drawer">
+                  <div class="hotspot-note-drawer-inner">
+                    <div class="px-4 py-3 rounded-sm bg-limestone/95 hairline-border">
+                      <div class="hotspot-note-display flex items-start gap-3 transition-opacity duration-300">
+                        <span class="hotspot-note-code font-display italic text-oxblood text-xs shrink-0 pt-0.5">Note 01</span>
+                        <p class="hotspot-note-text text-[12.5px] text-ink/90 font-light tracking-[0.03em] leading-relaxed"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="font-serif text-[15px] sm:text-base text-ink/85 font-light leading-[2.05] tracking-[0.03em]">
+                定制全景阳光茶室位于建筑北侧采光庭院端头，大面积玻璃天窗将四季天光与园区树冠直接引入地下层；相邻的花房以弧形深色金属拱门与黑白格地砖围合出静谧归家与观景过廊。
+              </p>
+            </div>
+
+            <!-- 右侧：1 个核心尺度数字 + 月洞圆窗框景 + 弧形黑钢花房拱门 (占 6 列) -->
+            <div class="lg:col-span-6 lg:pt-4 space-y-12 reveal-block">
+              <div class="grid grid-cols-2 gap-6 pb-8 hairline-b">
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    2.7<span class="text-2xl sm:text-3xl ml-0.5 text-brass">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    全景天窗茶室开间
+                  </span>
+                </div>
+                <div>
+                  <span class="block font-display text-4xl sm:text-5xl text-prussian font-light tracking-tight">
+                    3.8<span class="text-2xl sm:text-3xl ml-0.5 text-brass">m</span>
+                  </span>
+                  <span class="block mt-2 text-xs tracking-[0.09em] text-taupe">
+                    弧形花房连廊宽度
+                  </span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 items-start">
+                <div>
+                  <div class="gallery-matte rounded-sm">
+                    <div class="gallery-img-wrap rounded-sm aspect-[3/4] bg-linen">
+                      <img
+                        src="assets/photos/XN-018_web.jpg"
+                        alt="自影音室圆形洞窗穿越望向阳光茶室玻璃天窗与黄铜吊灯"
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                  </div>
+                  <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                    圆形洞窗借景 · 串联影音室与全景茶室
+                  </p>
+                </div>
+
+                <div class="sm:pt-12">
+                  <div class="gallery-matte rounded-sm">
+                    <div class="gallery-img-wrap rounded-sm aspect-[3/4] bg-linen">
+                      <img
+                        src="assets/photos/XN-016_web.jpg"
+                        alt="花房弧形黑钢拱门玄廊：黑白格马赛克地砖与顶部采光玻璃天窗"
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                  </div>
+                  <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                    阳光房弧形钢板拱门 · 黑白格地砖与玻璃天顶
+                  </p>
+                </div>
+              </div>
+
+              <!-- 移入阳光房章节的 XN-015：拱门内侧暖黄艺术墙面与绿植投影特写 -->
+              <div class="pt-4">
+                <div class="gallery-matte rounded-sm">
+                  <div class="gallery-img-wrap rounded-sm aspect-[4/3] bg-linen">
+                    <img
+                      src="assets/photos/XN-015_web.jpg"
+                      alt="阳光房内暖黄艺术涂料墙面、绿植光影、艺术画作与古董小边桌"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+                <p class="mt-3 text-[11.5px] text-taupe tracking-[0.08em]">
+                  阳光房一隅 · 顶部天光映照下的暖黄艺术涂料墙面、绿植投影与古董曲线小边桌
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ========================================================================
+         页尾查验资料：「装修与交付档案」（默认全部折叠，100% 真实解析数据）
+         ======================================================================== -->
+    <section id="archive" class="py-24 sm:py-32 lg:py-40 bg-diamond-linen hairline-t">
+      <div class="max-w-5xl mx-auto px-6 sm:px-10">
+
+        <div class="reveal-block flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 hairline-b">
+          <div>
+            <span class="font-display text-xs sm:text-sm tracking-[0.26em] uppercase text-oxblood block">
+              Specification &amp; Handover Dossier
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl text-ink font-light mt-2 tracking-[0.05em]">
+              装修与交付档案
+            </h2>
+            <p class="mt-2.5 text-xs sm:text-[13.5px] text-taupe font-light leading-relaxed">
+              以下建筑概况、机电系统、按区域整理的进口家具与灯具明细及交付边界，均据实录自本房源档案文件，供意向买家按需展开查验。
+            </p>
+          </div>
+
+          <button
+            id="toggle-all-archive-btn"
+            type="button"
+            class="self-start sm:self-auto shrink-0 px-4 py-2 rounded-sm border border-prussian/30 text-xs tracking-[0.14em] text-prussian hover:border-prussian hover:bg-prussian hover:text-limestone transition-colors"
+          >
+            全部展开
+          </button>
+        </div>
+
+        <!-- 6 项默认折叠手风琴（无本地资料的检测报告与维保记录已按规范隐藏，不展示空卡片） -->
+        <!-- TODO: 如业主后续补充第三方环境检测报告或设备维保记录，可在此新增对应折叠项 -->
+        <div class="divide-y divide-[rgba(26,44,71,0.14)] hairline-b">
+
+          <!-- 01 / 建筑概况、设计与硬装主材 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">01</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  建筑概况、设计与硬装主材
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-1 pl-0 sm:pl-11 space-y-5 text-xs sm:text-[13.5px] text-ink/85 font-light leading-relaxed">
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">所在位置</span>
+                      <span class="text-right text-ink">中粮·祥云国际生活区</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">楼层与户型</span>
+                      <span class="text-right text-ink">1F + B1 双层花园户型（含私家入户花园）</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">户型格局</span>
+                      <span class="text-right text-ink">4 间独立套房 + 1 间独立保姆套房，全屋共 7 间卫生间</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">建筑面积</span>
+                      <span class="text-right text-ink">593.16 平方米</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">装修完工时间</span>
+                      <span class="text-right text-ink">2021 年底</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">装修周期</span>
+                      <span class="text-right text-ink">设计及施工历时两年多</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">使用与保养情况</span>
+                      <span class="text-right text-ink">完工后业主长期出差及赴成都工作，实际居住时间极短，保养如新</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">设计与施工团队</span>
+                      <span class="text-right text-ink">北京壹柒设计事务所（戴国军）全案设计 · 尚层装饰施工总包</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">建筑改造要点</span>
+                      <span class="text-right text-ink">一楼楼板局部切割引光 · 重建阳光房 · B1 影音室端墙圆形洞窗</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">地面与墙面主材</span>
+                      <span class="text-right text-ink">原装进口木地板、饰面瓷砖、环保艺术涂料</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">空间定制与隔断</span>
+                      <span class="text-right text-ink">全屋定制收纳柜体、专业铁艺团队定制金属线条玻璃隔断</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">定制阳光房</span>
+                      <span class="text-right text-ink">拆除开发商原阳光房整体重新设计施工，配套威卢克斯（VELUX）电动天窗</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 / 全屋机电、门窗与声学系统配置 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">02</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  全屋机电、门窗与声学系统配置
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-1 pl-0 sm:pl-11 space-y-4 text-xs sm:text-[13.5px] text-ink/85 font-light leading-relaxed">
+                  <p class="text-taupe">全屋隐蔽工程管线与机电设备均按长期自住标准配置，具体品牌信息如下：</p>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3 pt-1">
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">中央空调与新风系统</span>
+                      <span class="text-right text-ink">日本大金（Daikin）· 温湿平衡与全天候微正压鲜氧循环</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">全屋净水 / 水处理系统</span>
+                      <span class="text-right text-ink">美国康尼蒂克（Kinetico）· 无电全自动软净水技术</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">全屋地暖系统</span>
+                      <span class="text-right text-ink">德国欧文托普（Oventrop）· 水力平衡与分室控温技术</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">全屋增压系统</span>
+                      <span class="text-right text-ink">丹麦丹佛斯（Danfoss）· 工业级静音变频增压</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">全屋网络与弱电</span>
+                      <span class="text-right text-ink">迈外迪（WiWide）商用方案 · 超 6 类/Cat8 网线、独立机柜、24 口交换机、8 个 AP 面板</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">屋顶电动天窗</span>
+                      <span class="text-right text-ink">丹麦威卢克斯（VELUX）· 重建阳光房及屋顶电动天窗</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">入户安全门</span>
+                      <span class="text-right text-ink">德国霍曼（Hörmann）· 入户防盗门</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">系统门窗</span>
+                      <span class="text-right text-ink">德国维卡（VEKA）· 建筑门窗系统</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">隐蔽排污系统</span>
+                      <span class="text-right text-ink">德国特驰（TECE）· 污水提升泵及排水工程</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">影音室声学吸音</span>
+                      <span class="text-right text-ink">丹麦 Kvadrat 织物吸音板 + 德国可耐福（Knauf）穿孔石膏吸音板</span>
+                    </div>
+                    <div class="py-3 hairline-t flex justify-between gap-4">
+                      <span class="text-taupe shrink-0">开关与排风设备</span>
+                      <span class="text-right text-ink">日本松下（Panasonic）开关插座及浴霸 · 日本三菱（Mitsubishi）厨卫换气扇</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 / 厨电、卫浴、建材与基础照明品牌 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">03</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  厨电、卫浴、建材与基础照明品牌
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-2 pl-0 sm:pl-11 space-y-7 text-xs sm:text-[13.5px] text-ink/85 font-light leading-relaxed">
+
+                  <!-- 厨房电器与厨盆 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">厨房电器与厨盆</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">嵌入式厨电</span>
+                        <span class="text-right text-ink">德国美诺（Miele）· 嵌入式烤箱、蒸箱、洗碗机、电磁炉四件套</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">燃气灶</span>
+                        <span class="text-right text-ink">意大利斯麦格（SMEG）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">冰箱</span>
+                        <span class="text-right text-ink">德国利勃海尔（Liebherr）· 海外采购</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">抽油烟机</span>
+                        <span class="text-right text-ink">日本富士帝（FUJIOH）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">厨房水槽</span>
+                        <span class="text-right text-ink">瑞士弗兰卡（Franke）</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 卫浴洁具系统 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">卫浴洁具系统</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">龙头与淋浴五金</span>
+                        <span class="text-right text-ink">德国汉斯格雅（Hansgrohe）· 花洒、卫浴龙头及厨盆龙头</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">陶瓷洁具</span>
+                        <span class="text-right text-ink">德国杜拉维特（Duravit）、德国唯宝（Villeroy &amp; Boch）、瑞士劳芬（LAUFEN）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">排水地漏</span>
+                        <span class="text-right text-ink">荷兰原装进口地漏</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 建筑建材、门墙与五金 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">建筑建材、门墙与五金</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">定制楼梯</span>
+                        <span class="text-right text-ink">诺梯乐（Nautilus）· 1F ↔ B1 实木直跑定制楼梯</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">进口木地板与移门</span>
+                        <span class="text-right text-ink">德国帕诺（Parador）及其他进口木地板（含帕诺黑色艺术地板定制三扇室内移门）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">室内门</span>
+                        <span class="text-right text-ink">厘芈（LILJL）极简定制/隐形门 · TATA 静音木门</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">乳胶漆涂料</span>
+                        <span class="text-right text-ink">英国麦兰德（Mylands）· 美国本杰明摩尔（Benjamin Moore）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">瓷砖、石材与饰面</span>
+                        <span class="text-right text-ink">雅素丽（AZULEV）、诺贝尔（Nabel）、上海洚泓 · 另含天然石材、进口马赛克、艺术玻璃砖、水磨石及定制榻榻米</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">瓷砖美缝</span>
+                        <span class="text-right text-ink">意大利马贝（MAPEI）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">定制柜体与铁艺木作</span>
+                        <span class="text-right text-ink">飞美环保定制柜体 + 定制橱柜、铁艺玻璃隔断、花房弧形钢板拱门</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">窗帘轨道</span>
+                        <span class="text-right text-ink">瑞士格宁斯（Silent Gliss）· 全屋静音轨道及父母房卫浴手动卷帘</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4 md:col-span-2">
+                        <span class="text-taupe shrink-0">移门与家具五金</span>
+                        <span class="text-right text-ink">日本蓝普（LAMP/世嘉智尼）轨道五金 · 德国海福乐（Häfele）厨房把手 · 美国进口移门拉手锁具 · 哥马斯（GEMASP）移门插销</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 基础建筑与装饰照明 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">基础建筑与装饰照明</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">无主灯建筑照明</span>
+                        <span class="text-right text-ink">意大利 FLUA · 全屋无主灯技术射灯、踢脚灯及隐形灯带（物理开关控制）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">室内装饰照明</span>
+                        <span class="text-right text-ink">德国柏曼（Paulmann）</span>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 / 进口家具与定制软装清册 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">04</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  进口家具与定制软装清册
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-2 pl-0 sm:pl-11 space-y-7 text-xs sm:text-[13px] font-light leading-relaxed">
+
+                  <!-- 定制家具、古董孤品与品牌家居 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">定制家具、古董孤品与品牌家居</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3">
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">全屋定制家具</span>
+                        <span class="text-right text-ink">瀚道手工家具制造工坊（曾为安缦酒店制作家具，承担本案大部分定制家具）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4">
+                        <span class="text-taupe shrink-0">意大利品牌家居</span>
+                        <span class="text-right text-ink">米索尼家居（MISSONI Home）</span>
+                      </div>
+                      <div class="py-3 hairline-t flex justify-between gap-4 md:col-span-2">
+                        <span class="text-taupe shrink-0">欧洲古董家具</span>
+                        <span class="text-right text-ink">海外多批次采购孤品（餐厅古董雕刻展示柜、古董花卉吊灯、主卧古董雕花梳妆斗柜、B1 古董木雕立柜、老木茶几等）</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 1F 一层家具 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">1F · 地上层</span>
+                    <div class="overflow-x-auto">
+                      <table class="w-full text-left border-collapse min-w-[580px]">
+                        <thead>
+                          <tr class="hairline-t hairline-b text-taupe text-[11.5px]">
+                            <th class="py-2.5 pr-3 font-normal">空间区域</th>
+                            <th class="py-2.5 pr-3 font-normal">品牌</th>
+                            <th class="py-2.5 pr-3 font-normal">品名</th>
+                            <th class="py-2.5 pr-3 font-normal">型号 / 规格</th>
+                            <th class="py-2.5 text-right font-normal">数量</th>
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[rgba(26,44,71,0.08)]">
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 餐厅—沙发区</td>
+                            <td class="py-2.5 pr-3 text-ink">VITRA</td>
+                            <td class="py-2.5 pr-3 text-ink">边几</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Cork Family / Model D</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 餐厅—沙发区</td>
+                            <td class="py-2.5 pr-3 text-ink">VITRA</td>
+                            <td class="py-2.5 pr-3 text-ink">边几</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Cork Family / Model E</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 餐厅—沙发区</td>
+                            <td class="py-2.5 pr-3 text-ink">KNOLL</td>
+                            <td class="py-2.5 pr-3 text-ink">扶手椅</td>
+                            <td class="py-2.5 pr-3 text-ink/85">1725 Planer Armchair 1725 A（CAT A 图片色）</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 西厨吧台</td>
+                            <td class="py-2.5 pr-3 text-ink">Moooi</td>
+                            <td class="py-2.5 pr-3 text-ink">吧凳</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Carbon Bar Stool</td>
+                            <td class="py-2.5 text-right text-ink">2</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 主卧室</td>
+                            <td class="py-2.5 pr-3 text-ink">POLTRONA FRAU</td>
+                            <td class="py-2.5 pr-3 text-ink">双人床 + 排骨架</td>
+                            <td class="py-2.5 pr-3 text-ink/85">GranTorino / 5602272（马鞍皮，L2170×W1880×H1050，适用 180×200 不含床垫）+ 排骨架 5050831（90×200 × 2）</td>
+                            <td class="py-2.5 text-right text-ink">1 套</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 父母房</td>
+                            <td class="py-2.5 pr-3 text-ink">MAXALTO</td>
+                            <td class="py-2.5 pr-3 text-ink">双人床 + 排骨架</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Filemone-Ovidio 9850_4+9846_4（床背板宽 2100mm）+ 排骨架 RAF2（180×200）</td>
+                            <td class="py-2.5 text-right text-ink">1 套</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">1F 儿童房</td>
+                            <td class="py-2.5 pr-3 text-ink">VITRA</td>
+                            <td class="py-2.5 pr-3 text-ink">书桌椅</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Allstar</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+
+                  <!-- B1 地下层家具 -->
+                  <div>
+                    <span class="text-xs tracking-[0.16em] text-prussian uppercase font-medium block mb-2.5">B1 · 地下层与全屋软装</span>
+                    <div class="overflow-x-auto">
+                      <table class="w-full text-left border-collapse min-w-[580px]">
+                        <thead>
+                          <tr class="hairline-t hairline-b text-taupe text-[11.5px]">
+                            <th class="py-2.5 pr-3 font-normal">空间区域</th>
+                            <th class="py-2.5 pr-3 font-normal">品牌</th>
+                            <th class="py-2.5 pr-3 font-normal">品名</th>
+                            <th class="py-2.5 pr-3 font-normal">型号 / 规格</th>
+                            <th class="py-2.5 text-right font-normal">数量</th>
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[rgba(26,44,71,0.08)]">
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 会客区</td>
+                            <td class="py-2.5 pr-3 text-ink">B&amp;B Italia</td>
+                            <td class="py-2.5 pr-3 text-ink">Camaleonda 组合沙发</td>
+                            <td class="py-2.5 pr-3 text-ink/85">CM96B_TS1 + (CM66P×2) + CM96TPD + CM96TPS + CM96PQ（同款沙发布）</td>
+                            <td class="py-2.5 text-right text-ink">6 件组合</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 会客区</td>
+                            <td class="py-2.5 pr-3 text-ink">Moooi</td>
+                            <td class="py-2.5 pr-3 text-ink">吧椅</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Monster Barstool / PMONSBAXHIV（高款，坐面高 76H）</td>
+                            <td class="py-2.5 text-right text-ink">2</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 会客厅长桌区</td>
+                            <td class="py-2.5 pr-3 text-ink">Moooi</td>
+                            <td class="py-2.5 pr-3 text-ink">餐椅</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Smoke Dining Chair / 8718282338958</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 会客区</td>
+                            <td class="py-2.5 pr-3 text-ink">Poltrona Frau</td>
+                            <td class="py-2.5 pr-3 text-ink">单人沙发</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Lyra Armchair / 5144111</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 会客区</td>
+                            <td class="py-2.5 pr-3 text-ink">Cassina</td>
+                            <td class="py-2.5 pr-3 text-ink">单椅</td>
+                            <td class="py-2.5 pr-3 text-ink/85">280 ZIG ZAG / 280 12</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 榻榻米区</td>
+                            <td class="py-2.5 pr-3 text-ink">Moooi</td>
+                            <td class="py-2.5 pr-3 text-ink">扶手椅 / 脚凳 / 角几</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Nut Lounge Chair + Nut Footstool（Cat IV）+ Urbanhike</td>
+                            <td class="py-2.5 text-right text-ink">各 1</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">B1 卧室 2</td>
+                            <td class="py-2.5 pr-3 text-ink">B&amp;B Italia</td>
+                            <td class="py-2.5 pr-3 text-ink">双人床 + 排骨架</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Tufty-Bed / LTU180（Lusso 布）+ 排骨架 RAF2（179×199）</td>
+                            <td class="py-2.5 text-right text-ink">1 套</td>
+                          </tr>
+                          <tr>
+                            <td class="py-2.5 pr-3 text-taupe">全屋软装</td>
+                            <td class="py-2.5 pr-3 text-ink">VITRA</td>
+                            <td class="py-2.5 pr-3 text-ink">搭毯</td>
+                            <td class="py-2.5 pr-3 text-ink/85">Colour Block Blankets / 201 639 02（240×130cm）</td>
+                            <td class="py-2.5 text-right text-ink">1</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 / 设计师灯具完整清册 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">05</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  设计师灯具完整清册
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-2 pl-0 sm:pl-11 text-xs sm:text-[13px] font-light">
+                  <div class="divide-y divide-[rgba(26,44,71,0.1)] hairline-t">
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">1F 餐厅</span>
+                      <span class="sm:col-span-7 text-ink">NEMO · PARLIAMENT 落地灯</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">1F 儿童房</span>
+                      <span class="sm:col-span-7 text-ink">FLOS · KELVIN EDGE BASE / F3452057 台灯（铬金属色）</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">B1 会客区</span>
+                      <span class="sm:col-span-7 text-ink">Moooi · Smoke Chandelier 吊灯</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">B1 会客厅</span>
+                      <span class="sm:col-span-7 text-ink">NEMO · LOGO FLOOR 落地灯</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">B1 楼梯正对墙面</span>
+                      <span class="sm:col-span-7 text-ink">NEMO · APPLIQUE À VOLET PIVOTANT PLIÉ 壁灯</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">1F/B1 多间卫浴与儿童房</span>
+                      <span class="sm:col-span-7 text-ink">Artemide · Teti 白色镜前灯（1F 儿童房 1 盏 · 1F 客卫 1 盏 · B1 客卫 1 盏 · B1 卧室二卫生间 2 盏）</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">5 件</span>
+                    </div>
+                    <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                      <span class="sm:col-span-3 text-taupe">现场灵活摆场</span>
+                      <span class="sm:col-span-7 text-ink">NEMO · ONLINES 台灯（按现场摆场情况调整位置）</span>
+                      <span class="sm:col-span-2 sm:text-right text-taupe">1 件</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 06 / 随屋留赠与交付边界说明 -->
+          <div class="archive-item">
+            <button
+              type="button"
+              aria-expanded="false"
+              class="archive-trigger w-full py-6 flex items-center justify-between gap-4 text-left group"
+            >
+              <div class="flex items-baseline gap-4 sm:gap-6">
+                <span class="font-display text-lg sm:text-xl text-oxblood">06</span>
+                <span class="font-serif text-base sm:text-lg text-ink font-normal tracking-[0.04em] group-hover:text-prussian transition-colors">
+                  随屋留赠与交付边界说明
+                </span>
+              </div>
+              <span class="archive-icon text-taupe text-lg font-light transition-transform duration-300">+</span>
+            </button>
+
+            <div class="archive-collapse-grid">
+              <div class="archive-collapse-inner">
+                <div class="pb-8 pt-2 pl-0 sm:pl-11 grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-[13.5px] font-light leading-relaxed">
+                  <div class="p-5 rounded-sm bg-limestone/85 hairline-border space-y-2.5">
+                    <span class="text-xs tracking-[0.14em] text-prussian uppercase font-medium block">
+                      固定硬装与机电系统（随屋交付）
+                    </span>
+                    <ul class="space-y-2 text-ink/90 pt-1">
+                      <li>· 全屋原装进口木地板、水磨石及厨卫饰面瓷砖</li>
+                      <li>· 定制铁艺金属线条玻璃隔断与全屋定制收纳柜体</li>
+                      <li>· B1 定制全景阳光茶室及私家入户花园基础景观</li>
+                      <li>· 大金中央空调新风、康尼蒂克净水、欧文托普地暖与丹佛斯增压系统</li>
+                    </ul>
+                  </div>
+
+                  <div class="p-5 rounded-sm bg-limestone/60 hairline-border space-y-2.5">
+                    <span class="text-xs tracking-[0.14em] text-oxblood uppercase font-medium block">
+                      活动家具、古董孤品与待确认项
+                    </span>
+                    <ul class="space-y-2 text-taupe pt-1">
+                      <!-- TODO: 待业主明确进口家具及古董孤品的留赠/搬离边界 -->
+                      <li>· 上述清册所列进口品牌家具及设计师灯具：随屋留赠或另议范围 [待补充]</li>
+                      <li>· 欧洲古董木雕立柜、古董吊灯、架上绘画及私人器物：搬离或留赠边界 [待补充]</li>
+                      <li>· 最终交付范围以看房现场核对清单及买卖双方正式合同约定为准</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         页尾「预约看房」(Private Viewing · 实名邀约制)
+         ======================================================================== -->
+    <section id="viewing" class="py-24 sm:py-32 lg:py-40 bg-diamond-light hairline-t">
+      <div class="max-w-5xl mx-auto px-6 sm:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <!-- 左侧：看房须知与一键复制房源简介 -->
+          <div class="lg:col-span-5 space-y-8 reveal-block">
+            <div>
+              <span class="font-display text-xs sm:text-sm tracking-[0.26em] uppercase text-oxblood block">
+                Private Viewing
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl text-ink font-light mt-2 tracking-[0.05em]">
+                预约看房
+              </h2>
+            </div>
+
+            <div class="space-y-4 text-xs sm:text-[13.5px] text-taupe font-light leading-[2.0]">
+              <p>
+                本房源位于北京顺义中粮祥云小镇，采用实名邀约制接待看房。请提前一至两天提交期望时段，确认安排后，我们将通过电话或微信向您发送具体楼栋门牌与地下车库停车指引。
+              </p>
+              <p>
+                看房现场备有一层与负一层建筑平面图、进口家具与灯具明细及主要机电设备资料供现场查验。
+              </p>
+            </div>
+
+            <div class="pt-4 hairline-t print-hide">
+              <button
+                id="copy-share-btn"
+                type="button"
+                class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-sm border border-prussian/35 text-xs sm:text-[13px] tracking-[0.12em] text-prussian hover:bg-prussian hover:text-limestone transition-all"
+              >
+                <span>复制房源专属链接与简介</span>
+                <span class="text-oxblood">↗</span>
+              </button>
+              <p class="mt-2.5 text-[11.5px] text-taupe">
+                便于粘贴至微信转发家人参考或委托经纪人预约对接。
+              </p>
+            </div>
+          </div>
+
+          <!-- 右侧：预约看房表单 -->
+          <div id="viewing-form-card" class="lg:col-span-7 bg-limestone/95 rounded-sm hairline-border p-7 sm:p-11 reveal-block shadow-sm">
+            <form id="viewing-form" class="space-y-6" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="visitor-name" class="block text-xs tracking-[0.12em] text-taupe mb-2">您的称呼 *</label>
+                  <input
+                    id="visitor-name"
+                    type="text"
+                    required
+                    placeholder="如：陈先生 / 林女士"
+                    class="w-full bg-transparent border-b border-prussian/25 py-2.5 text-sm text-ink placeholder:text-taupe/50 focus:outline-none focus:border-oxblood transition-colors rounded-none"
+                  />
+                </div>
+                <div>
+                  <label for="visitor-contact" class="block text-xs tracking-[0.12em] text-taupe mb-2">联系电话或微信号 *</label>
+                  <input
+                    id="visitor-contact"
+                    type="text"
+                    required
+                    placeholder="用于确认时段及发送楼栋门牌"
+                    class="w-full bg-transparent border-b border-prussian/25 py-2.5 text-sm text-ink placeholder:text-taupe/50 focus:outline-none focus:border-oxblood transition-colors rounded-none"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="visitor-slot" class="block text-xs tracking-[0.12em] text-taupe mb-2">期望看房时段</label>
+                <select
+                  id="visitor-slot"
+                  class="w-full bg-transparent border-b border-prussian/25 py-2.5 text-sm text-ink focus:outline-none focus:border-oxblood transition-colors rounded-none"
+                >
+                  <option value="午后阳光时段（13:30 – 16:30）">午后阳光时段（13:30 – 16:30 · 观察一层窗景与茶室天窗采光）</option>
+                  <option value="周末日间时段（10:30 – 16:30）">周末日间时段（10:30 – 16:30 · 方便家人同行查看双层动线）</option>
+                  <option value="傍晚灯光时段（18:00 – 20:00）">傍晚灯光时段（18:00 – 20:00 · 体验地下会客厅灯光氛围）</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="visitor-stage" class="block text-xs tracking-[0.12em] text-taupe mb-2">看房备注（选填）</label>
+                <textarea
+                  id="visitor-stage"
+                  rows="2"
+                  placeholder="如：自住置换 / 同行人数 / 合作经纪人实名带看（选填）"
+                  class="w-full bg-transparent border-b border-prussian/25 py-2 text-sm text-ink placeholder:text-taupe/50 focus:outline-none focus:border-oxblood transition-colors resize-none rounded-none"
+                ></textarea>
+              </div>
+
+              <p id="form-error-hint" class="hidden text-xs text-oxblood">
+                请填写您的称呼与联系电话（或微信号），以便我们与您确认时间。
+              </p>
+
+              <div id="form-confirm-card" class="hidden p-4 rounded-sm bg-linen/80 hairline-border text-xs sm:text-[13px] text-ink space-y-1">
+                <p class="font-serif text-sm text-prussian">预约意向已记录</p>
+                <p id="form-confirm-text" class="text-taupe font-light leading-relaxed"></p>
+              </div>
+
+              <div class="pt-2">
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto px-10 py-3 rounded-sm bg-prussian text-limestone text-xs sm:text-[13px] tracking-[0.18em] hover:bg-oxblood transition-colors duration-300"
+                >
+                  提交预约看房
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 极简页脚（无开发调试工具栏） ==================== -->
+  <footer class="bg-diamond-linen hairline-t py-9">
+    <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11.5px] text-taupe tracking-[0.07em]">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="font-serif text-ink">中粮 · 祥云国际生活区</span>
+        <span class="text-brass">｜</span>
+        <span>藏品级私享花园大平层</span>
+      </div>
+      <div>
+        <span>页面信息仅供看房前参考，具体交付边界以买卖双方正式签署合同为准</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 极简底部轻提示 Toast ==================== -->
+  <div id="minimal-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-300">
+    <div class="px-5 py-2.5 rounded-sm bg-prussian text-limestone text-xs tracking-[0.08em] shadow-md whitespace-nowrap">
+      <span id="minimal-toast-text">已复制至剪贴板</span>
+    </div>
+  </div>
+
+  <!-- ==================== 交互逻辑脚本 ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ------------------------------------------------------------
+       * 1. 轻量 Toast 提示工具
+       * ------------------------------------------------------------ */
+      const toastEl = document.getElementById('minimal-toast');
+      const toastTextEl = document.getElementById('minimal-toast-text');
+      let toastTimer = null;
+
+      function notify(message) {
+        toastTextEl.textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-2');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-2');
+        }, 2500);
+      }
+
+      /* ------------------------------------------------------------
+       * 2. 移动端导航抽屉控制
+       * ------------------------------------------------------------ */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+      const iconMenuOpen = document.getElementById('icon-menu-open');
+      const iconMenuClose = document.getElementById('icon-menu-close');
+
+      function setMobileDrawer(open) {
+        mobileMenuDrawer.classList.toggle('hidden', !open);
+        iconMenuOpen.classList.toggle('hidden', open);
+        iconMenuClose.classList.toggle('hidden', !open);
+      }
+
+      mobileMenuBtn.addEventListener('click', function () {
+        setMobileDrawer(mobileMenuDrawer.classList.contains('hidden'));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMobileDrawer(false);
+        });
+      });
+
+      /* ------------------------------------------------------------
+       * 3. 画册慢速渐显 (IntersectionObserver)
+       * ------------------------------------------------------------ */
+      const revealBlocks = document.querySelectorAll('.reveal-block');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealBlocks.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        revealBlocks.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      /* ------------------------------------------------------------
+       * 4. 双层微缩建筑平面随行导览 (Key Plan) + 明暗主题联动
+       * ------------------------------------------------------------ */
+      const keyplanFloating = document.getElementById('keyplan-floating');
+      const keyplanPanel = document.getElementById('keyplan-panel');
+      const keyplanMobilePill = document.getElementById('keyplan-mobile-pill');
+      const keyplanPillLabel = document.getElementById('keyplan-pill-label');
+      const keyplanActiveName = document.getElementById('keyplan-active-name');
+      const keyplanCollapseBtn = document.getElementById('keyplan-collapse-btn');
+      const keyplanReopenBtn = document.getElementById('keyplan-reopen-btn');
+      const spatialMonograph = document.getElementById('spatial-monograph');
+
+      const zoneMap = {
+        f1public: ['kp-zone-f1public'],
+        f1private: ['kp-zone-f1private', 'kp-zone-f1private-east'],
+        b1living: ['kp-zone-b1living'],
+        b1retreat: ['kp-zone-b1retreat', 'kp-zone-b1retreat-east'],
+        gardentea: ['kp-zone-gardentea']
+      };
+
+      function highlightKeyPlanZone(zoneKey, labelText, themeMode) {
+        Object.keys(zoneMap).forEach(function (k) {
+          zoneMap[k].forEach(function (id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('is-active', k === zoneKey);
+          });
+        });
+        if (keyplanActiveName) keyplanActiveName.textContent = labelText;
+        if (keyplanPillLabel) keyplanPillLabel.textContent = labelText.replace(/^[IVX]+\s*·\s*/, '');
+        if (keyplanFloating) keyplanFloating.classList.toggle('is-dark', themeMode === 'dark');
+      }
+
+      function checkMonographVisibility() {
+        if (!spatialMonograph) return;
+        const rect = spatialMonograph.getBoundingClientRect();
+        const viewportH = window.innerHeight || document.documentElement.clientHeight;
+        const inSpatialArea = rect.top < viewportH * 0.45 && rect.bottom > viewportH * 0.3;
+
+        if (inSpatialArea) {
+          keyplanFloating.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+          keyplanFloating.classList.add('opacity-100', 'translate-y-0');
+        } else {
+          keyplanFloating.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+          keyplanFloating.classList.remove('opacity-100', 'translate-y-0');
+        }
+      }
+
+      window.addEventListener('scroll', checkMonographVisibility, { passive: true });
+      window.addEventListener('resize', checkMonographVisibility);
+      checkMonographVisibility();
+
+      if ('IntersectionObserver' in window) {
+        const chapterObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                const zone = entry.target.getAttribute('data-chapter-zone');
+                const label = entry.target.getAttribute('data-chapter-label');
+                const mode = entry.target.getAttribute('data-theme-mode') || 'light';
+                if (zone && label) {
+                  highlightKeyPlanZone(zone, label, mode);
+                }
+              }
+            });
+          },
+          { threshold: 0.22 }
+        );
+        document.querySelectorAll('[data-chapter-zone]').forEach(function (sec) {
+          chapterObserver.observe(sec);
+        });
+      }
+
+      document.querySelectorAll('.keyplan-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const targetSel = trigger.getAttribute('data-target');
+          const targetEl = document.querySelector(targetSel);
+          if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth' });
+          if (window.innerWidth < 1024) {
+            keyplanPanel.classList.add('hidden');
+            keyplanMobilePill.classList.remove('hidden');
+          }
+        });
+      });
+
+      keyplanCollapseBtn.addEventListener('click', function () {
+        if (window.innerWidth >= 1024) {
+          keyplanPanel.classList.add('lg:hidden');
+          keyplanReopenBtn.classList.remove('hidden');
+          keyplanReopenBtn.classList.add('lg:inline-flex');
+        } else {
+          keyplanPanel.classList.add('hidden');
+          keyplanMobilePill.classList.remove('hidden');
+        }
+      });
+
+      keyplanReopenBtn.addEventListener('click', function () {
+        keyplanPanel.classList.remove('lg:hidden');
+        keyplanReopenBtn.classList.add('hidden');
+        keyplanReopenBtn.classList.remove('lg:inline-flex');
+      });
+
+      keyplanMobilePill.addEventListener('click', function () {
+        keyplanMobilePill.classList.add('hidden');
+        keyplanPanel.classList.remove('hidden');
+      });
+
+      /* ------------------------------------------------------------
+       * 5. 家具与灯具轻触 + 注脚交互（默认收起，点击展开/切换/再点收起）
+       * ------------------------------------------------------------ */
+      document.querySelectorAll('.hotspot-group').forEach(function (group) {
+        const pins = group.querySelectorAll('.craft-note-pin');
+        const drawer = group.querySelector('.hotspot-note-drawer');
+        const display = group.querySelector('.hotspot-note-display');
+        const codeEl = group.querySelector('.hotspot-note-code');
+        const textEl = group.querySelector('.hotspot-note-text');
+        const isDarkSection = Boolean(group.closest('[data-theme-mode="dark"]'));
+        let activeIdx = null;
+
+        function resetAllPins() {
+          pins.forEach(function (btn) {
+            const symbol = btn.querySelector('.pin-symbol');
+            const isOxblood = btn.getAttribute('data-pin-accent') === 'oxblood';
+            if (isDarkSection) {
+              btn.classList.remove('bg-brass-light', 'text-obsidian', 'scale-110');
+              if (isOxblood) {
+                btn.classList.add('bg-oxblood/92', 'text-obsidian-ink');
+              } else {
+                btn.classList.add('bg-obsidian/88', 'text-brass-light');
+              }
+            } else {
+              btn.classList.remove('bg-prussian', 'text-limestone', 'scale-110');
+              if (isOxblood) {
+                btn.classList.add('bg-oxblood/92', 'text-limestone');
+              } else {
+                btn.classList.add('bg-limestone/92', 'text-prussian');
+              }
+            }
+            if (symbol) symbol.classList.remove('rotate-45');
+          });
+        }
+
+        pins.forEach(function (btn, idx) {
+          btn.addEventListener('click', function () {
+            if (!drawer || !display || !codeEl || !textEl) return;
+
+            if (activeIdx === idx && drawer.classList.contains('is-open')) {
+              drawer.classList.remove('is-open');
+              resetAllPins();
+              activeIdx = null;
+              return;
+            }
+
+            activeIdx = idx;
+            resetAllPins();
+
+            const symbol = btn.querySelector('.pin-symbol');
+            if (isDarkSection) {
+              btn.classList.remove('bg-obsidian/88', 'text-brass-light', 'bg-oxblood/92', 'text-obsidian-ink');
+              btn.classList.add('bg-brass-light', 'text-obsidian', 'scale-110');
+            } else {
+              btn.classList.remove('bg-limestone/92', 'text-prussian', 'bg-oxblood/92', 'text-limestone');
+              btn.classList.add('bg-prussian', 'text-limestone', 'scale-110');
+            }
+            if (symbol) symbol.classList.add('rotate-45');
+
+            const code = btn.getAttribute('data-note-code') || ('Note 0' + (idx + 1));
+            const text = btn.getAttribute('data-note-text') || '';
+
+            if (drawer.classList.contains('is-open')) {
+              display.style.opacity = '0.25';
+              setTimeout(function () {
+                codeEl.textContent = code;
+                textEl.textContent = text;
+                display.style.opacity = '1';
+              }, 120);
+            } else {
+              codeEl.textContent = code;
+              textEl.textContent = text;
+              display.style.opacity = '1';
+              drawer.classList.add('is-open');
+            }
+          });
+        });
+      });
+
+      /* ------------------------------------------------------------
+       * 6. 页尾「装修与交付档案」折叠手风琴（默认全部收起）
+       * ------------------------------------------------------------ */
+      const archiveItems = document.querySelectorAll('.archive-item');
+      const toggleAllArchiveBtn = document.getElementById('toggle-all-archive-btn');
+
+      function setAccordionState(itemEl, open) {
+        const btn = itemEl.querySelector('.archive-trigger');
+        const grid = itemEl.querySelector('.archive-collapse-grid');
+        const icon = itemEl.querySelector('.archive-icon');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        grid.classList.toggle('is-open', open);
+        icon.style.transform = open ? 'rotate(45deg)' : 'rotate(0deg)';
+      }
+
+      function updateToggleAllLabel() {
+        const allOpen = Array.from(archiveItems).every(function (item) {
+          return item.querySelector('.archive-collapse-grid').classList.contains('is-open');
+        });
+        toggleAllArchiveBtn.textContent = allOpen ? '全部收起' : '全部展开';
+      }
+
+      archiveItems.forEach(function (item) {
+        const trigger = item.querySelector('.archive-trigger');
+        trigger.addEventListener('click', function () {
+          const isOpen = item.querySelector('.archive-collapse-grid').classList.contains('is-open');
+          setAccordionState(item, !isOpen);
+          updateToggleAllLabel();
+        });
+      });
+
+      toggleAllArchiveBtn.addEventListener('click', function () {
+        const anyClosed = Array.from(archiveItems).some(function (item) {
+          return !item.querySelector('.archive-collapse-grid').classList.contains('is-open');
+        });
+        archiveItems.forEach(function (item) {
+          setAccordionState(item, anyClosed);
+        });
+        updateToggleAllLabel();
+      });
+
+      /* ------------------------------------------------------------
+       * 7. 预约看房表单校验与一键复制房源简介
+       * ------------------------------------------------------------ */
+      const shareCopyText = [
+        '【中粮·祥云国际生活区 ｜ 大师联袂定制·藏品级私享花园大平层】',
+        '位置：北京 · 顺义中粮祥云小镇（具体楼栋门牌确认预约后提供）',
+        '格局：1F + B1 双层花园大平层 · 建筑面积 593.16 平方米 · 全景阳光茶室',
+        '机电配置：大金空调新风 / 康尼蒂克净水 / 欧文托普地暖 / 丹佛斯增压',
+        '软装品牌：Poltrona Frau · Maxalto · B&B Italia · Cassina · Moooi · VITRA · KNOLL · NEMO · FLOS · Artemide',
+        '看房方式：实名邀约制',
+        '线上空间画册：' + window.location.href
+      ].join('\n');
+
+      function fallbackCopy(text) {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'fixed';
+        tempArea.style.top = '-9999px';
+        tempArea.style.opacity = '0';
+        document.body.appendChild(tempArea);
+        tempArea.focus();
+        tempArea.select();
+        try {
+          document.execCommand('copy');
+          notify('已复制房源专属链接与简介');
+        } catch (err) {
+          console.error('Copy failed:', err);
+        } finally {
+          document.body.removeChild(tempArea);
+        }
+      }
+
+      const copyShareBtn = document.getElementById('copy-share-btn');
+      if (copyShareBtn) {
+        copyShareBtn.addEventListener('click', function () {
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(shareCopyText).then(function () {
+              notify('已复制房源专属链接与简介');
+            }).catch(function () {
+              fallbackCopy(shareCopyText);
+            });
+          } else {
+            fallbackCopy(shareCopyText);
+          }
+        });
+      }
+
+      const viewingForm = document.getElementById('viewing-form');
+      const formErrorHint = document.getElementById('form-error-hint');
+      const formConfirmCard = document.getElementById('form-confirm-card');
+      const formConfirmText = document.getElementById('form-confirm-text');
+
+      if (viewingForm) {
+        viewingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nameVal = document.getElementById('visitor-name').value.trim();
+          const contactVal = document.getElementById('visitor-contact').value.trim();
+          const slotVal = document.getElementById('visitor-slot').value;
+
+          if (!nameVal || !contactVal) {
+            formErrorHint.classList.remove('hidden');
+            formConfirmCard.classList.add('hidden');
+            return;
+          }
+          formErrorHint.classList.add('hidden');
+          formConfirmText.textContent =
+            '感谢您，' + nameVal + '。已记录您「' + slotVal + '」的看房意向，将通过 ' +
+            contactVal + ' 与您联系确认具体日期并发送楼栋门牌及停车指引。';
+          formConfirmCard.classList.remove('hidden');
+          viewingForm.reset();
+          notify('预约意向已提交');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
